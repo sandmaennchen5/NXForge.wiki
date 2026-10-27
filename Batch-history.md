@@ -1,5 +1,7 @@
 <!-- Generated from docs/Batch-history.md; edit the source repository and export again. -->
 
+[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Batch-history) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Batch-history)
+
 # Batch history and resume
 
 The batch page lists recent saved scans (default 5, configurable from 1 to 100 under Settings > Program > History). Each saved scan has its own file:

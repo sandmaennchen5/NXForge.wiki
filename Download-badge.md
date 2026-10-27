@@ -1,5 +1,7 @@
 <!-- Generated from .github/Download-badge.md; edit the source repository and export again. -->
 
+[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Download-badge) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Download-badge)
+
 # Download badge
 
 The badge data is stored in [downloads.json](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/.github/downloads.json).

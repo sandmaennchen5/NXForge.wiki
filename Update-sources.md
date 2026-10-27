@@ -1,5 +1,7 @@
 <!-- Generated from src/config/Update-sources.md; edit the source repository and export again. -->
 
+[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Update-sources) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Update-sources)
+
 # Update source configuration
 
 Edit `src/config/package-manifest.json`. Publishing fills in the version and executable name. Keep the internal application ID stable. The default still uses the existing GitHub repository, with no active migrations.

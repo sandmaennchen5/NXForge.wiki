@@ -1,5 +1,7 @@
 <!-- Generated from docs/Firmware-verification.md; edit the source repository and export again. -->
 
+[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Firmware-verification) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Firmware-verification)
+
 # Firmware verification
 
 Use File check to open a firmware ZIP/7z, a firmware folder or an individual NCA. Batch check detects firmware candidates in directories and mixed archives. Select a firmware result to view Firmware verification details; CSV export includes the report.

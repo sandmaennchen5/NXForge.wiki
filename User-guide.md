@@ -1,5 +1,7 @@
 <!-- Generated from docs/User-guide.md; edit the source repository and export again. -->
 
+[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/User-guide) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-User-guide)
+
 # User guide
 
 [Documentation index](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Documentation) · [Project overview](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Home)

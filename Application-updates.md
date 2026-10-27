@@ -1,5 +1,7 @@
 <!-- Generated from docs/Application-updates.md; edit the source repository and export again. -->
 
+[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Application-updates) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Application-updates)
+
 # Application updates and release packages
 
 Open **Settings → Updates** to check for an application update or download and install an offered release. Start also links to this page. Automatic startup checks are optional and never install without confirmation. Network failures are logged and leave the viewer usable.

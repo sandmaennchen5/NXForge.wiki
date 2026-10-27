@@ -1,5 +1,7 @@
 <!-- Generated from docs/NSZ-plugin.md; edit the source repository and export again. -->
 
+[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/NSZ-plugin) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-NSZ-plugin)
+
 # Plugin nicoboss/nsz
 
 NxFileViewer uses the official [nicoboss/nsz](https://github.com/nicoboss/nsz) Windows CLI as a separate process. The viewer's built-in NSZ reader remains responsible for browsing and integrity checks; conversion does not replace it.

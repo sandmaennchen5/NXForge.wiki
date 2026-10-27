@@ -1,5 +1,7 @@
 <!-- Generated from docs/README.md; edit the source repository and export again. -->
 
+[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Documentation) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Documentation)
+
 # Documentation
 
 [Project overview and downloads](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Home) · [Changelog](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/CHANGELOG.md)

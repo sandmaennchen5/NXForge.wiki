@@ -1,5 +1,7 @@
 <!-- Generated from src/config/README.md; edit the source repository and export again. -->
 
+[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Configuration) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Configuration)
+
 # Configuration
 
 Documentation for the four configuration files lives alongside them in this directory.

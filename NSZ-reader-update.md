@@ -1,5 +1,7 @@
 <!-- Generated from docs/NSZ-reader-update.md; edit the source repository and export again. -->
 
+[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/NSZ-reader-update) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-NSZ-reader-update)
+
 # NCZ reader comparison with NSZ 5.0.0 and master
 
 Included in NxFileViewer 3.0.4.

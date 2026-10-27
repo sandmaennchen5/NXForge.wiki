@@ -1,5 +1,7 @@
 <!-- Generated from docs/Development.md; edit the source repository and export again. -->
 
+[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Development) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Development)
+
 # Development and publishing
 
 [Documentation index](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Documentation) · [Project overview](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Home)

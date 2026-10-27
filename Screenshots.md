@@ -1,5 +1,7 @@
 <!-- Generated from docs/Screenshots.md; edit the source repository and export again. -->
 
+[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Screenshots) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Screenshots)
+
 # Screenshots
 
 [Project overview](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Home) · [Documentation index](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Documentation)

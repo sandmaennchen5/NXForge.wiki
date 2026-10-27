@@ -1,1 +1,1 @@
-Generated from the [NxFileViewer documentation](https://github.com/sandmaennchen5/fork_NxFileViewer/tree/master/docs). Edit the source files and export again to update these pages.
+Generated from the [NxFileViewer documentation](https://github.com/sandmaennchen5/fork_NxFileViewer/tree/master/docs). English sources are maintained in the application repository; German translations are maintained only in the wiki repository.

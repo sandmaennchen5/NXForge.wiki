@@ -1,5 +1,7 @@
 <!-- Generated from docs/Icon-provenance.md; edit the source repository and export again. -->
 
+[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Icon-provenance) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Icon-provenance)
+
 # Icon provenance
 
 The existing icon artwork is retained without modification.

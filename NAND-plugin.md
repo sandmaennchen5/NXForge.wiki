@@ -1,5 +1,7 @@
 <!-- Generated from docs/NAND-plugin.md; edit the source repository and export again. -->
 
+[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/NAND-plugin) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-NAND-plugin)
+
 # NxNandManager plugin
 
 The **NAND** workspace includes a native, read-only FAT32 explorer for dump files, split dumps and Windows NAND drives. [THZoria/NxNandManager](https://github.com/THZoria/NxNandManager) remains available as a separate CLI process for detailed NAND information and raw partition export. Restore, resizing and AutoRCM changes are not exposed.

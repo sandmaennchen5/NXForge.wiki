@@ -1,5 +1,7 @@
 <!-- Generated from docs/SD-and-MTP.md; edit the source repository and export again. -->
 
+[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/SD-and-MTP) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-SD-and-MTP)
+
 # Homebrew, Switch SD cards and MTP
 
 [Documentation index](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Documentation) · [Project overview](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Home)

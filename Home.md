@@ -1,5 +1,7 @@
 <!-- Generated from README.md; edit the source repository and export again. -->
 
+[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Home) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Home)
+
 # NxFileViewer Fork v4
 
 [![Viewer downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/sandmaennchen5/fork_NxFileViewer/master/.github/downloads.json)](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Download-badge)

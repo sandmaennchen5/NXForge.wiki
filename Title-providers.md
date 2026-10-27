@@ -1,5 +1,7 @@
 <!-- Generated from docs/Title-providers.md; edit the source repository and export again. -->
 
+[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Title-providers) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Title-providers)
+
 # Title metadata and website sources
 
 Choose **Title name source** under **Settings → Program**. Presets are named choices; editable URL fields are shown where applicable.

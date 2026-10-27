@@ -1,5 +1,7 @@
 <!-- Generated from fw/README.md; edit the source repository and export again. -->
 
+[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Firmware-reference-maintenance) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Firmware-reference-maintenance)
+
 # Nintendo Switch Firmware DAT sync
 
 This folder maintains one cumulative DAT for **all** firmware releases discovered in `THZoria/NX_Firmware`, including normal releases, rebootless updates and pre-releases.

@@ -1,5 +1,7 @@
 <!-- Generated from docs/PACKAGE_ENGINES.md; edit the source repository and export again. -->
 
+[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/PACKAGE_ENGINES) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-PACKAGE_ENGINES)
+
 # Package engines
 
 Under **Plugins → Merge / Split contents / NSP ↔ XCI**, configure either backend:

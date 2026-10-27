@@ -1,5 +1,7 @@
 <!-- Generated from docs/licenses/README.md; edit the source repository and export again. -->
 
+[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/License-inventory) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-License-inventory)
+
 # License inventory maintenance
 
 CREDITS.txt lists direct and transitive runtime packages from

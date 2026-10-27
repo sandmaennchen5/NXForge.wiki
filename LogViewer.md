@@ -1,5 +1,7 @@
 <!-- Generated from docs/LogViewer.md; edit the source repository and export again. -->
 
+[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/LogViewer) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-LogViewer)
+
 # NxFileViewer Fork LogViewer
 
 A standalone Windows viewer for diagnostic logs. NxFileViewer, plugins and key

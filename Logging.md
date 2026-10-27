@@ -1,5 +1,7 @@
 <!-- Generated from docs/Logging.md; edit the source repository and export again. -->
 
+[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Logging) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Logging)
+
 # Logging
 
 The general minimum severity is configured in Settings. Under **Plugins → Plugin log levels**,

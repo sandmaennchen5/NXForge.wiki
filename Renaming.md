@@ -1,5 +1,7 @@
 <!-- Generated from docs/Renaming.md; edit the source repository and export again. -->
 
+[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Renaming) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Renaming)
+
 # Naming patterns and batch naming
 
 Patterns and character replacements are configured under **Settings → Naming settings**. The Renaming page links to this tab. Choose a preset separately for applications, updates, DLC, same-game combined packages (SuperNSP / SuperXCI), and mixed packages / DLC collections. The current pattern remains visible and can be copied. Choose **Manual** to open an editor; a manual pattern also has an **Edit** button. The editor validates variables and modifiers before accepting. Cancel leaves the previous pattern unchanged. Settings Apply/Cancel still controls whether the complete settings draft is saved.

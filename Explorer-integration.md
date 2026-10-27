@@ -1,5 +1,7 @@
 <!-- Generated from docs/Explorer-integration.md; edit the source repository and export again. -->
 
+[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Explorer-integration) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Explorer-integration)
+
 # Explorer integration
 
 Settings → Program → Windows file associations provides independent controls for the classic and modern Explorer menus. Registration does not change the default app, Windows UserChoice, or the existing Open with registration. Both menus use the same native `IExplorerCommand` extension.
