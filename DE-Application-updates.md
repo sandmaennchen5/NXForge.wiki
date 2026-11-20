@@ -88,3 +88,20 @@ Alte Updater können an bestimmte ZIP-Namen und Release-Strukturen gebunden sein
 Übergangs-Pakete müssen weiterhin erreichbar bleiben, wenn solche Installationen
 ohne Zwischenschritte aktualisiert werden sollen. Moderne Vollpaket-Updates
 benötigen keine separate Hilfupdater-EXE.
+## Neu in 4.1.1-beta3
+
+Eine x86-App prüft zusätzlich passende x64-Releases in derselben .NET-Auslieferung.
+Ist x64 neuer als jedes passende x86-Angebot, erscheint das Update mit „nur x64“.
+Auf x64-Windows führen sowohl der Installieren-Button als auch der manuelle
+64-Bit-Wechsel durch die ausdrückliche Wechselbestätigung. Auf x86-Windows ist
+x64 nicht installierbar; der Hinweis nennt die Voraussetzung. Ein älteres
+verfügbares x86-Update bleibt dort installierbar.
+
+Gibt es dieselbe neue Version für beide Architekturen, bleibt die normale
+Aktualisierung bei x86. Vor dem Ende von x86-Releases noch eine x86-Version mit
+dieser neuen Prüfung veröffentlichen. Vorher installierte ältere Updater ändern
+sich dadurch nicht rückwirkend.
+
+Getrennte Bereinigungsschalter entfernen erkannte NSZ-Download-Caches und alte
+Kronos-GUI-Sitzungen mit Bestätigung. Aktive Installationen, Schlüssel und gesperrte
+Dateien bleiben geschützt.

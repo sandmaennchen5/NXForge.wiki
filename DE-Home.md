@@ -12,7 +12,7 @@ basierend auf LibHac.
 
 ## Einstieg
 
-1. Viewer-ZIP für x64 oder x86 herunterladen und entpacken.
+1. Viewer-ZIP für x64, x86 oder Windows ARM64 herunterladen und entpacken.
 2. Die Variante self-contained enthält .NET. Die Standardvariante benötigt die
    .NET 10 Desktop Runtime passend zur gewählten Architektur.
 3. `NxFileViewerFork.exe` aus einem beschreibbaren Ordner starten.
@@ -45,3 +45,19 @@ beim Wechsel zwischen den Arbeitsbereichen erhalten.
 
 Weitere Anleitungen stehen in der [Dokumentation](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Documentation).
 Die vollständige englische Originalseite ist über den Sprachumschalter erreichbar.
+## Neu in 4.1.1-beta3
+
+WPF-Pakete gibt es für x64, x86 und Windows ARM64, jeweils mit oder ohne .NET.
+Die aktuelle Entwicklungsversion ist **4.1.1-beta3**.
+
+Unter **Info** stehen Fehler-/Funktionsmeldungen mit Support-ID und Umfragen bereit.
+Die Umfragen unterstützen Deutsch/Englisch, private Freitext-Antworten und
+„Nicht teilnehmen“. Der erste Statistik-Hinweis erklärt die Daten; Schließen, Esc
+und der sichtbare Zehn-Sekunden-Countdown lassen die Statistik aktiviert.
+
+- [Community-Funktionen](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Community)
+- [Änderungen seit beta2](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Changelog)
+- [Experimentelle Avalonia-Oberflächen](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Avalonia)
+
+Die Avalonia-Ausgaben sind separate Experimente und bieten nicht alle Funktionen
+der WPF-Hauptanwendung. Linux/macOS sind dadurch noch keine geprüften Releaseziele.

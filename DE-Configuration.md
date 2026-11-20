@@ -2,6 +2,8 @@
 
 [English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Configuration) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Configuration)
 
+> Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
+
 # Konfiguration und Standardwerte
 
 Die vier Dateien stehen im Hauptrepository unter src/config:

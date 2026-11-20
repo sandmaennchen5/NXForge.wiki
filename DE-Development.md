@@ -65,3 +65,18 @@ siehe [Explorer-Integration](https://github.com/sandmaennchen5/fork_NxFileViewer
 Release-Diagnosen verwenden /_/NxFileViewer/ statt des lokalen Checkoutpfads;
 Laufzeit-Dateipfade bleiben sichtbar. Lizenzhinweise sind im Programm unter Info
 auch offline verfügbar.
+## Neu in 4.1.1-beta3
+
+Die Desktop- und Transition-Projekte verwenden **4.1.1-beta3**. Publish und
+Release-Workflow übernehmen weiter die Hauptprojektversion bzw. den expliziten
+Version-Parameter. Die Explorer-Paketversion bleibt unabhängig.
+
+Der WPF-Publish baut Viewer und LogViewer für x64/x86/ARM64, Transition-Pakete für
+x64/x86, jeweils mit/ohne Runtime. EXE-Auswahl: `-ViewerArm64`, `-LogViewerArm64`
+und jeweils `WithRuntime`.
+
+Der lokale `PublishTest.ps1` erlaubt mehrere ausgewählte Projekte und mehrere
+EXE-Kopien mit getrennten Zielnamen. Avalonia-Viewer und -LogViewer müssen von
+WPF-Zielnamen unterschieden werden. Siehe [Avalonia](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Avalonia).
+
+Das Vorbereiten der Dateien erstellt keinen Tag und veröffentlicht kein Release.

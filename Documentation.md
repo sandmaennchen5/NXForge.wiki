@@ -4,7 +4,7 @@
 
 # Documentation
 
-[Project overview and downloads](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Home) · [Changelog](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/CHANGELOG.md)
+[Project overview and downloads](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Home) · [Changelog](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Changelog)
 
 ## Using the viewer
 
@@ -21,6 +21,7 @@
 | Convert, merge and split NSP/XCI | [Package engines](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/PACKAGE_ENGINES) |
 | NAND dumps and partition export | [NAND plugin](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/NAND-plugin) |
 | File associations and Explorer menus | [File associations](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/User-guide#windows-file-associations) · [Explorer integration](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Explorer-integration) |
+| Feedback, Support ID, polls and usage statistics | [Community features](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Community) |
 | Application and plugin updates | [Updates](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Application-updates) |
 | Settings, caches and local storage | [Storage](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/User-guide#updates-and-local-storage) |
 | Interface examples | [Screenshot gallery](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Screenshots) |
@@ -29,6 +30,7 @@
 
 - [Export and publish the GitHub wiki](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Wiki-publishing)
 
+- [Experimental Avalonia builds](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Avalonia)
 - [Build, tests and publishing](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Development)
 - [Editable application and naming defaults](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Configuration)
 - [External sources and package manifests](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Update-sources)

@@ -116,3 +116,14 @@ die Registrierung erneuern.
 
 [Explorer-Menüs](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Explorer-integration), [NAND](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-NAND-plugin) und
 [SD/MTP](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-SD-and-MTP) haben eigene Anleitungen.
+## Neu in 4.1.1-beta3
+
+Unter **Info → Fehler / Funktionswunsch melden** lassen sich beide Arten von
+Meldungen senden. Die öffentliche Support-ID hilft beim Wiederfinden. Ein
+anonymisierter öffentlicher Log-Auszug und das unveränderte private Sitzungslog
+sind unabhängig auswählbar.
+
+**Info → Umfragen** bietet Auswahl- und private Freitext-Antworten. „Nicht
+teilnehmen“ speichert die Entscheidung beim Dienst und entfernt weitere
+Start-Erinnerungen; „Doch teilnehmen“ hebt das wieder auf. Die Sprachauswahl
+verändert keine Stimme. Siehe [Community-Funktionen](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Community).

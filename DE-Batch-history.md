@@ -2,6 +2,8 @@
 
 [English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Batch-history) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Batch-history)
 
+> Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
+
 # Stapelverlauf und Fortsetzen
 
 Standardmäßig werden fünf Scans gespeichert; unter Einstellungen → Programm →

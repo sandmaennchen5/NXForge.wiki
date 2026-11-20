@@ -2,6 +2,8 @@
 
 [English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Download-badge) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Download-badge)
 
+> Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
+
 # Download-Zähler
 
 Der Badge verwendet [downloads.json](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/.github/downloads.json).

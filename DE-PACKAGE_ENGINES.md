@@ -2,6 +2,8 @@
 
 [English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/PACKAGE_ENGINES) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-PACKAGE_ENGINES)
 
+> Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
+
 # Paketwerkzeuge: Rust und Kronos
 
 Unter Plugins → Zusammenführen / Inhalte aufteilen / NSP ↔ XCI stehen zwei

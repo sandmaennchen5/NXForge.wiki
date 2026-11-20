@@ -16,6 +16,8 @@ Start offers a NAND shortcut and buttons to open installed plugin GUIs. The upda
 
 The interface supports English, French, German and Spanish, with light, dark and system themes. The first launch starts maximized; saved window placement is respected when enabled. Info lists application details and keyboard shortcuts.
 
+In **Info**, choose **Report an issue** to describe a problem. If you include a session log excerpt, review and edit it before sending. Reports appear publicly on GitHub. With a configured feedback service, you can authorize the report with a GitHub account or submit it without one.
+
 ## File check
 
 - Open NSP, NSZ, XCI, XCZ or standalone NCA files, including supported packages inside ZIP/7z archives. Separate file-dialog filters cover game packages, archives, NCA content and NAND images/split dumps.
@@ -30,6 +32,16 @@ The interface supports English, French, German and Spanish, with light, dark and
 Settings → Program → Verification provides three independent automatic-verification checkboxes: opening files inside the program (including single-file drag and drop), opening through Windows (double-click, Open with or a startup file argument), and dropping files/folders into batch mode. All default to off. Verification starts after loading and can be cancelled. Completed cached checks are not repeated automatically; batch history display does not start verification.
 
 The built-in solid NCZ reader caches a decoded prefix under `Temp/NCZ` to avoid repeated full decompression on backward reads. The first forward skip still requires decoding the preceding data, and temporary disk usage can approach the payload size. Temporary hash-reader caches are released after each NCA, including cancellation or failure; package closure also releases nested NCZ caches, preventing accumulation across completed batch files. Keep enough free space for the active content. Block NCZ files use bounded block reads and indexed lookup. ZstdSharp.Port remains at 0.8.8. See [NCZ reader notes](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/NSZ-reader-update).
+
+## NUP files
+
+Enable **Settings → Optional Features → NUP support (experimental)** to open `.nup` files in File check or include them in Batch check. The option defaults to off.
+
+Use the package selector in **Overview** to inspect the base game, updates and DLC. **Content** shows `base/`, `updates/<version>/` and `dlc/<title-id>/<index>/` for packages present in the container. Expand a package to browse its ExeFS and RomFS folders.
+
+**Verify integrity** compares the SHA-256 digest of each stored file with the digest recorded in the container. The check decompresses Zstandard data as it reads it and can be cancelled. Batched checks support the **NUP** file-type filter.
+
+Register the updated [Explorer integration](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Explorer-integration) for direct open and verify actions in Windows Explorer.
 
 ## Batch check
 
@@ -117,3 +129,12 @@ See [NAND setup](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/NAND-p
 In **Settings → Program → Windows file associations**, click **Register NxFileViewer Fork** to register `.nsp`, `.nsz`, `.xci`, `.xcz` and `.nro` for the current Windows user. The shared stable ProgID `NxFileViewerFork.File` uses the adjacent native `NxFileViewerFork.Open.exe` launcher, quoted together with the file argument. The main application is `NxFileViewerFork.exe`; the launcher reads its name from an adjacent `NxFileViewerFork.Open.target` reference and is refreshed when the application starts. Package updates preserve file associations. Then choose **NxFileViewer Fork** through Windows **Open with → Choose another app → Always** for each extension you want as default. Existing defaults and original-viewer registrations are preserved. Repeat registration after moving the app to another folder; no administrator rights are required. Registration takes effect immediately, independently of saving or cancelling settings.
 
 See [classic and modern Explorer menus](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Explorer-integration).
+
+## Feedback and polls
+
+In the WPF viewer, **Info → Report a bug / request a feature** accepts both types
+of report. It shows the public Support ID and independent public-anonymized/private-
+original log options. **Info → Polls** supports bilingual choices, private free text
+and **Not participating** / undo. Optional startup reminders exclude declined,
+answered, hidden and closed polls. See [community features](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Community) for the
+usage-reporting explanation, ten-second first-start prompt and service requirements.

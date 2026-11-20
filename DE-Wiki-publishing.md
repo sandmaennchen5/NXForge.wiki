@@ -63,3 +63,9 @@ Ein sourceSha256 pro Eintrag erkennt geänderte englische Quellen. Dann erschein
 ein Hinweis auf die möglicherweise veraltete Übersetzung. Nach deutscher
 Überarbeitung den Hash aktualisieren. Es findet keine automatische externe
 Übersetzung statt; kein API-Schlüssel ist nötig.
+## Neu in 4.1.1-beta3
+
+Der Export umfasst nun auch den Changelog, Community-Funktionen und Avalonia.
+Englische Seiten stammen aus dem Hauptrepository; deutsche Texte weiterhin nur
+aus `.nxfileviewer-wiki-de.json` im Wiki-Verzeichnis. Ein Export schreibt lokale
+Dateien, führt aber keinen Commit oder Push aus.

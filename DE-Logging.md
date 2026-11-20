@@ -39,3 +39,12 @@ Automatische Messungen erzwingen keine Garbage Collection.
 Die sichtbare Logansicht hält höchstens 2.000 Einträge. Ältere Meldungen bleiben
 in der Sitzungsdatei; die aktive Dateigruppenüberschrift bleibt sichtbar.
 Siehe [Speicherdiagnose](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Memory-diagnostics).
+## Neu in 4.1.1-beta3
+
+Der Sitzungskopf enthält Programm-/Build- und Assembly-Version, Betriebssystem,
+Plattform, Prozess-/OS-Architektur, WPF/Avalonia, .NET-Auslieferung und Runtime-ID.
+Damit sind x86/x64/ARM64 und gebündelte oder systemweite Runtime unterscheidbar.
+
+Nur der öffentlich geteilte Log-Auszug wird lokal anonymisiert und bleibt vor dem
+Senden bearbeitbar. Das optionale private Original bleibt unverändert und kann
+persönliche Pfade/Namen enthalten. Siehe [Community-Funktionen](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Community).

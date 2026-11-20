@@ -8,16 +8,18 @@
 
 Browse, verify and manage Nintendo Switch packages in a Windows desktop application based on [LibHac](https://github.com/Thealexbarney/LibHac).
 
-**[Download](https://github.com/sandmaennchen5/fork_NxFileViewer/releases)** · **[Documentation](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Documentation)** · **[Screenshots](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Screenshots)** · **[Changelog](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/CHANGELOG.md)** · **[Discord](https://discord.gg/tjvhd3jw3d)**
+**[Download](https://github.com/sandmaennchen5/fork_NxFileViewer/releases)** · **[Documentation](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Documentation)** · **[Screenshots](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Screenshots)** · **[Changelog](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Changelog)** · **[Discord](https://discord.gg/tjvhd3jw3d)**
 
 ## Get started
 
-1. Download and extract the **x64** or **x86** viewer ZIP.
+1. Download and extract the **x64**, **x86** or **Windows ARM64** WPF viewer ZIP matching your system.
 2. Choose **self-contained** to include .NET, or install [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) for the standard ZIP.
 3. Start `NxFileViewerFork.exe` from a writable folder and configure your keys under **Settings → Keys**.
 4. Open a file, drop files/folders into Batch, or use the optional Explorer menu.
 
 Firmware references, the standalone LogViewer and Explorer setup packages are separate downloads. See [installation and updates](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Application-updates).
+
+The current development prerelease is **4.1.1-beta3**; see the [changes since beta2](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Changelog#411-beta3---2026-11-20). Experimental Avalonia builds have a smaller feature set than the WPF viewer.
 
 ## Features
 
@@ -25,6 +27,7 @@ Firmware references, the standalone LogViewer and Explorer setup packages are se
 | --- | --- |
 | [File browser](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/User-guide#file-check) | NSP, NSZ, XCI, XCZ, NCA and Super packages; content tree, metadata, images and exports |
 | [Integrity checks](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/User-guide#file-check) | NCA hashes and signatures, missing contents/keys, package structure and security information |
+| [NUP (experimental)](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/User-guide#nup-files) | Base game, update and DLC metadata, ExeFS/RomFS browsing and SHA-256 verification in File and Batch |
 | [Batch processing](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/User-guide#batch-check) | Multiple files/folders, selected-file actions, filtering, sorting, saved history and CSV/Excel export |
 | [Renaming](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Renaming) | Independent game/update/DLC/Super/multi-package presets, custom variables, simulation and target folders |
 | [Compression](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/NSZ-plugin) | NSP ↔ NSZ and XCI ↔ XCZ using nicoboss/nsz or nscb_rust, with source/output verification |
@@ -50,6 +53,10 @@ Detailed workflows, configuration and limitations are in the **[documentation](h
 ![Batch game overview](https://raw.githubusercontent.com/sandmaennchen5/fork_NxFileViewer/master/screenshots/Batch-Game-Overview.png)
 
 [All screenshots](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Screenshots)
+
+## Feedback and community
+
+Report bugs or feature requests, find your Support ID and participate in polls under **Info**. See [feedback, polls and usage statistics](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Community) for public/private log choices, reminders, optional reporting and companion-service requirements.
 
 ## Development and credits
 

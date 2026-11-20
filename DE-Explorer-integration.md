@@ -2,6 +2,8 @@
 
 [English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Explorer-integration) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Explorer-integration)
 
+> Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
+
 # Windows-Explorer-Integration
 
 Unter Einstellungen → Programm → Windows-Dateizuordnungen lassen sich klassisches
