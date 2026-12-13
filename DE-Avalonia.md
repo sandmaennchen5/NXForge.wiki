@@ -2,26 +2,14 @@
 
 [English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Avalonia) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Avalonia)
 
-# Experimentelle Avalonia-Oberflächen
+# Avalonia-Anwendungen
 
-Seit **4.1.1-beta3** gibt es separate Viewer- und LogViewer-Projekte mit Avalonia.
-Sie sind Experimente und bieten keine vollständige Funktionsgleichheit zur WPF-App.
-Linux/macOS sind damit noch keine geprüften oder veröffentlichten Releaseziele.
+Viewer und LogViewer verwenden Avalonia. Der Viewer wird für Windows, Linux und macOS gebaut. Die Windows-Explorer-Erweiterung gehört zum Windows-Paket.
 
-Der Viewer bietet Datei-/Paketübersicht, gemeinsame Metadaten, NCA-Hash-/Signatur-
-prüfungen soweit möglich, Stapelordner mit Abbruch, lokale Firmware-Referenzen und
-Umbenennen mit Simulation. Deutsch/Englisch/Französisch/Spanisch sowie helles/dunkles/
-automatisches Theme sind wählbar. Einstellungen liegen separat in
-`NxFileViewerFork.Avalonia.settings.json` neben der EXE.
+## Pakete und Daten
 
-WPF-Community-Funktionen, vollständige Pluginverwaltung, Updater, Explorer-Integration
-und weitere Arbeitsabläufe sind damit nicht automatisch in Avalonia vorhanden.
-Der Avalonia-LogViewer teilt Parser und Texte mit dem WPF-LogViewer, hat aber eine
-separate Oberfläche.
+Unter Windows und Linux kann der Viewer seinen Datenordner neben der Anwendung verwenden. Alternativ sind Dokumente und der benutzerspezifische Datenordner verfügbar. Unter macOS stehen das App-Bundle und die üblichen macOS-Datenpfade zur Verfügung. Siehe [Installation und Datenpfade](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Installation).
 
-- `src/NxFileViewer.Avalonia` → `NxFileViewerFork.Avalonia.exe`
-- `src/NxFileViewer.LogViewer.Avalonia` → `NxFileViewerFork.LogViewer.Avalonia.exe`
+## Wechsel von WPF
 
-Der normale `Publish.ps1`-Releasepfad bleibt WPF. Für lokale Tests kann
-`PublishTest.ps1` Projekte auswählen und mehrere EXEs mit getrennten Zielnamen
-kopieren. Details: [Entwicklung und Publish](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Development).
+Der Viewer kann ältere Einstellungen und WPF-Stapelverläufe übernehmen. Für lokale Release-Pakete ist `-Extras CompatibilityWpf41 UpdateManifest` der aktuelle Schalter für die alten WPF-ZIP-Namen. Weitere verfügbare Kompatibilitätsoptionen stehen unter [Anwendungsupdates](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Application-updates).

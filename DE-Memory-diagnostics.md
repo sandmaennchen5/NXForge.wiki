@@ -2,6 +2,8 @@
 
 [English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Memory-diagnostics) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Memory-diagnostics)
 
+> Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
+
 # Speicherdiagnose
 
 Die globale Protokollstufe Trace aktiviert passive Messungen von Arbeitsspeicher,

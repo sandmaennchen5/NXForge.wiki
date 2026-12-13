@@ -33,10 +33,9 @@ Wähle ein Thema. Über English/Deutsch auf jeder übersetzten Seite kannst du d
 - [Pflege der Lizenznachweise](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-License-inventory)
 
 Die deutschen Anleitungen liegen ausschließlich im Wiki. Die englischen Originale bleiben im Hauptrepository die ausführliche technische Referenz. Keine Schlüsselwerte oder privaten Laufzeitdaten werden exportiert.
-## Neu in 4.1.1-beta3
 
-- [Feedback, Support-ID, Umfragen und Statistik](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Community)
-- [Experimentelle Avalonia-Ausgaben](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Avalonia)
-- [Changelog](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Changelog)
+## Neu in 4.2.1
 
-Die ausführlichen technischen Anleitungen bleiben über die englische Sprachfassung erreichbar.
+- [Änderungen in 4.2.1](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Changelog)
+- [StandardNSP prüfen und neu bauen](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-StandardNSP)
+- [Avalonia-Anwendungen](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Avalonia)

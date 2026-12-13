@@ -2,38 +2,17 @@
 
 [English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Changelog) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Changelog)
 
-# Änderungen in 4.1.1-beta3
+# Änderungen in 4.2.1
 
-Stand: **20. November 2026**, gegenüber dem Prerelease **4.1.1-beta2**.
+Stand: **13. Dezember 2026**. Diese Version fasst Beta 1 bis Beta 4 und die letzten Korrekturen zusammen.
 
-## Neu
+- StandardNSP für Einzel- und Stapelprüfung. Der Neuaufbau schreibt eine separate Datei und meldet deren SHA-256.
+- Prüfstatus für Basisspiel, Update und DLC in Mehrfachpaketen. Die Inhaltsauswahl zeigt Typ, Titel-ID und Name. Die Stapeltabelle synchronisiert die ausgewählte Inhaltszeile mit der Übersicht.
+- Titel und Publisher werden aus einer befüllten Sprache vorausgewählt. Ein lesbares Ersatzbild desselben Inhalts kann auch ohne Sprachtext angezeigt werden.
+- NXPress installieren und aktualisieren, als Paket-Engine nutzen und NUP- oder NXFormat-Dateien bearbeiten.
+- Fehlende Titel-Keys importieren. Downloads sichern vorhandene Schlüsseldateien vor dem Ersetzen.
+- Sphaira-Dateien per USB-MTP unter 64-Bit-Linux und macOS importieren. Dateizuordnungen auf beiden Plattformen in den Einstellungen verwalten.
+- Optionale Einstellungen als zwei Kästen auf einer Seite. Update-Dialog mit Changelog und Hinweisen. Wechsel von x86 auf x64 auf kompatiblen Windows-Systemen.
+- Ubuntu- und Alpine-Docker-Images mit noVNC, Firmware-Hashreferenzen für 23.6.0 und Avalonia 12.2.1.
 
-- Stabile öffentliche Support-ID und Fehler-/Funktionsmeldungen mit und ohne GitHub.
-- Unabhängige öffentliche anonymisierte und private unveränderte Log-Anhänge.
-- App-Rückmeldung mit Empfangskennung, wenn der Webdienst eine Meldung vor der GitHub-Erstellung annimmt.
-- Zweisprachige App-Umfragen mit privaten Freitext-Antworten, optionalen Start-Hinweisen
-  und gespeicherter Nichtteilnahme.
-- Optionale pseudonyme Nutzungsstatistik mit Erklärung und Einstellung im Programm.
-- WPF-Viewer-/LogViewer-Pakete für Windows ARM64.
-- Experimentelle separate Avalonia-Viewer-/LogViewer-Projekte.
-- Getrennte Discord-Benachrichtigungen für Releases und Prereleases.
-
-## Geändert und korrigiert
-
-- Reports und Logs zeigen die vollständige Prerelease-/Build-Version und Systemdetails.
-- x86 erkennt neuere x64-only-Versionen; Wechsel auf x64-Windows nur mit Bestätigung,
-  x86-Windows erhält einen Hinweis auf die 64-Bit-Voraussetzung.
-- Statistik-Abfrage: Schließen/Esc und zehn Sekunden Countdown lassen aktiviert;
-  „Deaktivieren“ schaltet ausdrücklich aus.
-- Dark-Mode-Texte und neue Community-Texte sind korrigiert/lokalisiert.
-- Bereinigung alter Programm-/Pluginversionen sowie separate NSZ-Caches und Kronos-Sitzungen.
-- NSCB Desktop als optionale externe GUI von nscb_rust unterscheidbar.
-- Mehrere Test-EXEs mit getrennten Namen kopierbar; Avalonia-Ausgaben korrekt erkannt.
-- Transition-Updater baut wieder mit der gemeinsamen Antwortschnittstelle.
-- Paketerkennung toleriert kurze Stream-Lesezugriffe.
-
-Änderungen ausschließlich am Webdienst stehen getrennt in
-`tools/feedback/CHANGELOG.md`. Dieser Changelog beschreibt die Anwendung und
-veröffentlicht kein Release automatisch.
-
-[Vollständiger englischer Changelog und Historie](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Changelog)
+Die englische Fassung enthält den vollständigen Versionsverlauf.

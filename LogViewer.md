@@ -30,19 +30,10 @@ Windows display language and English otherwise.
 
 ## Build
 
-From the repository root, publish all standalone WPF LogViewer ZIPs for x64/x86/ARM64, with
-and without the runtime:
+Publish the LogViewer with `./Publish.ps1 -LogViewerOnly` from the repository root.
+For a specific platform use `-AvaloniaLogViewer -AvaloniaRuntimeIdentifiers win-x64`.
+Packages use the name `NxFileViewerFork.LogViewer_v<VERSION>_<RID>-with-net.zip`
+or `NxFileViewerFork.LogViewer_v<VERSION>_<RID>-without-net.zip`.
 
-```powershell
-.\Publish.ps1 -LogViewerOnly
-```
-
-The default `.\Publish.ps1` includes these packages; `-SkipLogViewer` omits them.
-Package names use `NxFileViewerFork.LogViewer_v<VERSION>[_self-contained]_<ARCH>.zip`.
-For individual EXE selectors, see [development and publishing](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Development#individual-executables).
-
-## Experimental Avalonia variant
-
-`src/NxFileViewer.LogViewer.Avalonia` builds `NxFileViewerFork.LogViewer.Avalonia.exe`
-with a separate interface and shared log parsing/text resources. It is distinct
-from the WPF executable and its release ZIPs. See [Avalonia builds](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Avalonia).
+The project is `src/NxFileViewer.LogViewer/NxFileViewer.LogViewer.csproj`.
+See [development and publishing](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Development) for more build targets.

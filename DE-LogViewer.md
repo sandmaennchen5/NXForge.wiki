@@ -38,9 +38,7 @@ Im Stamm des Hauptrepositories:
 Damit entstehen x64-/x86-ZIPs mit und ohne Runtime. Ohne Auswahl enthält der
 normale Publish-Aufruf diese Pakete ebenfalls; -SkipLogViewer lässt sie aus.
 Einzelne EXE-Varianten beschreibt die [Build-Anleitung](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Development).
-## Neu in 4.1.1-beta3
 
-Der WPF-LogViewer wird zusätzlich für Windows ARM64 gebaut. Die eigenständige
-Avalonia-Variante heißt `NxFileViewerFork.LogViewer.Avalonia.exe` und verwendet
-denselben Log-Parser in einer separaten Oberfläche. Sie ist nicht das WPF-Release-
-Paket. Siehe [Avalonia-Ausgaben](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Avalonia).
+## Aktuelle Ausgabe
+
+Der eigenständige LogViewer verwendet Avalonia. Unter Windows heißt die ausführbare Datei `NxFileViewerFork.LogViewer.exe`. Siehe [Avalonia-Anwendungen](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Avalonia).

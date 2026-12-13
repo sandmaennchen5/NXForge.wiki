@@ -2,6 +2,8 @@
 
 [English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/NSZ-reader-update) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-NSZ-reader-update)
 
+> Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
+
 # Technik des NCZ-Lesers
 
 Die Referenz vergleicht den eingebauten C#-NCZ-Leser mit NSZ 5.0.0 und dem damals

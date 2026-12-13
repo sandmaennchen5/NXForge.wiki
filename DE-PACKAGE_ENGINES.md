@@ -4,17 +4,11 @@
 
 > Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
 
-# Paketwerkzeuge: Rust und Kronos
+# Paketwerkzeuge: Rust, Kronos und NXPress
 
-Unter Plugins → Zusammenführen / Inhalte aufteilen / NSP ↔ XCI stehen zwei
-Backends zur Verfügung:
+Unter **Einstellungen → Plugins → Zusammenführen / Inhalte aufteilen / Umwandeln** kannst du eine Hauptengine und eine optionale Backupengine wählen. Zur Auswahl stehen nscb_rust, Kronos / NSC_BUILDER und NXPress. Die Auswahl für Kompression und Dekompression ist unabhängig.
 
-- cxfcxf / nscb_rust: Pfad zu `nscb_rust.exe`.
-- Kronos / NSC_BUILDER: Ordner mit `runtime/python.exe` und `ztools/squirrel.py`.
-
-Nach der Auswahl Übernehmen drücken. Status und Aktionen verwenden die
-gespeicherten Einstellungen. Die Engine für Kompression/Dekompression ist davon
-unabhängig.
+Unter **Einstellungen → Optionale Funktionen** enthält der Kasten **Plugins** die Schalter für Plugins und Startseiten-Verknüpfungen. Deaktivierte Plugins stehen für neue Aufgaben nicht zur Auswahl. Bei verwalteten Installationen bietet der Viewer beim Deaktivieren die Deinstallation an.
 
 ## Installation
 

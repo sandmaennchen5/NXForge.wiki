@@ -10,6 +10,7 @@
 
 | Topic | Documentation |
 | --- | --- |
+| Install on Windows, Linux or macOS and find the data folder | [Installation](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Installation) |
 | Workspace, supported files and integrity checks | [User guide](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/User-guide) |
 | Batch scans, selected-file actions and filters | [Batch workflows](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/User-guide#batch-check) · [History](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Batch-history) |
 | Naming presets, variables and simulation | [Renaming](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Renaming) |
@@ -18,11 +19,13 @@
 | Homebrew, SD cards, emuMMC and Sphaira | [SD and MTP](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/SD-and-MTP) |
 | ZIP/7z archives and firmware | [Archives](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/User-guide#archives-and-firmware) · [Firmware verification](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Firmware-verification) |
 | Compression and decompression | [NSZ plugin](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/NSZ-plugin) |
+| Check and rebuild StandardNSP dumps | [StandardNSP guide](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/StandardNSP) |
 | Convert, merge and split NSP/XCI | [Package engines](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/PACKAGE_ENGINES) |
 | NAND dumps and partition export | [NAND plugin](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/NAND-plugin) |
 | File associations and Explorer menus | [File associations](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/User-guide#windows-file-associations) · [Explorer integration](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Explorer-integration) |
-| Feedback, Support ID, polls and usage statistics | [Community features](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Community) |
+| Feedback, Support ID, polls and system reports | [Community features](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Community) |
 | Application and plugin updates | [Updates](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Application-updates) |
+| Installation, data and configuration migrations | [Migration overview](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Migrations) |
 | Settings, caches and local storage | [Storage](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/User-guide#updates-and-local-storage) |
 | Interface examples | [Screenshot gallery](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Screenshots) |
 
@@ -30,7 +33,7 @@
 
 - [Export and publish the GitHub wiki](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Wiki-publishing)
 
-- [Experimental Avalonia builds](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Avalonia)
+- [First converted Avalonia applications (early beta)](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Avalonia)
 - [Build, tests and publishing](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Development)
 - [Editable application and naming defaults](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Configuration)
 - [External sources and package manifests](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Update-sources)

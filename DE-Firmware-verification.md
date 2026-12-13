@@ -2,6 +2,8 @@
 
 [English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Firmware-verification) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Firmware-verification)
 
+> Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
+
 # Firmware-Prüfung
 
 Firmware-ZIP/7z, Ordner oder einzelne Firmware-NCAs in der Dateiprüfung öffnen.

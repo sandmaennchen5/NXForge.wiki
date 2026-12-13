@@ -2,11 +2,11 @@
 
 [English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Community) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Community)
 
+> Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
+
 # Feedback, Umfragen und Nutzungsstatistik
 
-Diese Funktionen gehören zur WPF-Anwendung und benötigen einen passenden separat
-bereitgestellten HTTPS-Webdienst. Die experimentelle Avalonia-Ausgabe bietet sie
-noch nicht in gleichem Umfang.
+Feedback, Umfragen und Systemberichte sind im Avalonia-Viewer verfügbar. Für die jeweiligen Funktionen muss ein passender HTTPS-Begleitdienst eingerichtet sein.
 
 ## Fehler und Funktionswünsche
 

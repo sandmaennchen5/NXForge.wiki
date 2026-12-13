@@ -10,58 +10,99 @@ Changes specific to the separately deployed web service are recorded in `tools/f
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [4.1.1-beta3] - 2026-11-20
+## [Unreleased]
 
-Changes since the 4.1.1-beta2 prerelease.
+## [4.2.1] - 2026-12-13
+
+This release combines the changes from 4.2.1-beta1 through beta4 and the final release fixes.
 
 ### Added
 
-- Add a stable public Support ID, copy/search actions and an optional display name for reports without GitHub. Include the Support ID in reports submitted with either sign-in method.
-- Extend reporting to bugs and feature requests, with independently selectable anonymized public log excerpts and unchanged private session-log uploads. Show receipt/status feedback when the companion service accepts a report before GitHub issue creation.
-- Add German/English in-app polls with shared votes, optional startup reminders, persistent **Not participating** and undo actions, and private free-text responses for suggestions. Respect server-configured participation, result visibility and reminder settings.
-- Add optional usage reporting with a first-start explanation, settings control, daily/build-change limits and non-blocking offline handling.
-- Publish Windows ARM64 WPF viewer and LogViewer packages, with standard and self-contained variants, including update-manifest, workflow and download-badge support.
-- Add experimental Avalonia viewer and LogViewer projects. The viewer includes package inspection, batch SHA-256 checks, local firmware comparison, language/theme preferences and rename preview/application; this is not full WPF feature parity.
-- Add separate Discord release/prerelease webhook notifications after release publication.
+- Check and rebuild uncompressed NSPs as StandardNSP in single-file and batch mode. Rebuild compatible dumps as separate files with SHA-256 results. Batch results can show a StandardNSP status column. [Issue #55](https://github.com/sandmaennchen5/fork_NxFileViewer/issues/55)
+- Validate CNMT content hashes and sizes, tickets, certificates and PFS0 layout during StandardNSP checks. Rebuild compatible personalized dumps with Common Tickets and DBI updates with a matching signed ticket from a reference NSP.
+- Inspect NCA signatures and integrity for each base game, update and DLC in multi-content packages. Keep the overall package result in the File section, and show each content's result in the batch overview and table. [Issue #88](https://github.com/sandmaennchen5/fork_NxFileViewer/issues/88)
+- Install and update NXPress, use it for supported package operations, and pack, unpack or convert NUP and NXFormat files from the NUP menu. Configure a primary and optional backup engine for compression and package operations.
+- Import missing entries from a local title key file. Preserve existing entries and back up existing key files before replacing them during downloads.
+- Import Sphaira USB MTP files on 64-bit Linux and macOS, manage file associations on both platforms, and verify firmware against Nintendo Switch 23.6.0 hash references.
+- Add Ubuntu and Alpine Docker builds with browser access through noVNC.
+- Import Sphaira files with libmtp into the local cache. Docker builds include only the native application libraries for their target x64 or ARM64 architecture.
 
 ### Changed
 
-- Use the informational application version, including its prerelease suffix, in reports. Include OS/platform, process/OS architecture, UI framework, runtime distribution and RID in session headers.
-- Let x86 installations detect newer x64-only releases. Offer an explicitly confirmed switch on x64 Windows, report the Windows requirement on x86 Windows, and retain the selected runtime distribution and preview channel.
-- Keep the startup update summary focused on available updates, omitting routine saved-response notices.
-- Make NSCB Desktop's optional external GUI role distinct from the nscb_rust engine. Expose separate safe cleanup actions for NSZ download caches and old Kronos GUI sessions.
-- Add configurable test-publish project selection and copying of multiple executables with independent destination names. Keep WPF/Avalonia test executables distinct.
-- Explain usage reporting in the selected app language. Closing the first-start prompt, pressing Esc or allowing its visible ten-second countdown to expire keeps reporting enabled; **Disable** explicitly turns it off.
-- Share package-signature detection, package metadata and firmware-comparison logic between the WPF and Avalonia frontends.
+- Show content type, Title ID and title name in multi-content selectors. Identify associated titles in the file tree and synchronize expanded batch table rows with the selected content in the overview.
+- Choose portable, Documents or per-user data storage. Keep managed plugin installations in stable folders and archive earlier versions for rollback. Group optional settings into Features and Plugins on one page, and offer to uninstall a managed plugin when disabling it.
+- Show a release's changelog and notices before confirming an in-app update. Offer a switch from x86 to x64 on compatible Windows systems, prefer eligible native Linux and macOS packages, and make completed backups available for rollback.
+- Use the shared localization catalog for StandardNSP, NXPress, NUP, update, key-management and integration messages in English, German, French and Spanish.
+- Support per-character filename replacement rules and update Avalonia to 12.2.1.
+- Label unavailable engines, verify package contents before publishing output and place the NSZ block size selector directly below compression mode. NUP archive operations can run without production keys.
+- Check NXPress downloads with SHA-256 and launch its interface from Settings or the Start page. Use the configured production keys for the interface when available.
+- Repair managed plugin paths when moving the data folder. Keep up to three program or plugin rollback archives per component and store update data in the active data folder.
+- Configure Windows, Linux and macOS runner labels independently. Generate release download instructions from the built packages and include build durations in local publish size reports.
 
 ### Fixed
 
-- Restore old-version cleanup for application and managed-plugin layouts while protecting active installations, keys, locked files and pending/failed recovery data.
-- Correct dark-theme labels in reporting/polls and localize the added community/settings interfaces. Remove the poll window's web-overview button.
-- Correct test publishing to locate and rename the actual Avalonia output executables.
-- Restore transition-updater compilation with the shared GitHub response-notice API.
-- Read complete package signatures even when a stream returns short reads, preserving NSP/NSZ, XCI/XCZ and NRO detection.
+- Choose a language with a title or publisher in the single-file and batch overviews. Use a readable icon from the same content when the selected language has no readable icon, including when every text field is empty. [Issue #89](https://github.com/sandmaennchen5/fork_NxFileViewer/issues/89)
+- Check NSO headers and segment bounds in NUP ExeFS, and use the viewer data folder for solid NCZ decoding from a read-only AppImage.
+- Improve Linux NAND drive discovery, report permission requirements, and improve Linux distribution identification in logs, including SteamOS.
+- Report invalid lines skipped during title key import and reject downloads whose destinations overlap another key file or its backup.
+- Remove old batch-history JSON files after successful conversion, clear the nicoboss/nsz download cache after installation and remove temporary firmware-hash backups after refresh.
+- Fix managed plugin installation and migration, including NXPress, and use platform-neutral file-manager wording for batch actions.
 
-## [4.1.1-beta2] - 2026-11-17
+### Verified
+
+- Rebuilt base, update and DLC dumps from nxdumptool, Sphaira and DBI to the same SHA-256 values as the nxdumptool references, including personalized base and DLC dumps.
+
+### Upgrade notes
+
+- The updater recognizes NXForge 1.0.0 as the successor to NxFileViewer Fork 4.2.1. On first regular launch, NXForge can move the selected legacy data folder to `NXForge-Data` in the same location.
+
+## [4.2.0] - 2026-11-29
 
 ### Added
 
-- Add experimental NUP support for individual files and batch scans under Settings → Optional Features. Show base games, updates and DLC in the package overview with available metadata and icons.
+- Add in-app updates for Linux AppImages and installed macOS app bundles. The updater checks the download, replaces the app at its existing path and restores the previous version if the updated app fails to open.
+- Build Linux executable ZIPs, direct AppImages and versioned AppImage ZIPs containing `NxFileViewerFork.AppImage`. Build macOS app bundles with Finder and Dock icons in direct DMGs and app ZIPs. The macOS updater prefers a matching DMG.
+- Offer separate GitHub Actions downloads for Windows, Linux, macOS and firmware hashes. Platform archives include the selected Viewer and LogViewer builds, and the Windows archive includes Explorer packages.
+- Create application-menu and desktop shortcuts from the Viewer on Linux, for both the standalone executable and the AppImage.
+- Add optional Linux ARM32 (`linux-arm`) publishing and updater validation for executable ZIPs. ARM32 remains disabled in the default release matrix.
+- Add installation and data-path documentation for Windows, Linux and macOS, plus headless publishing instructions and upgrade paths for older versions.
+
+### Changed
+
+- Migrate the Viewer, standalone LogViewer and Windows transition application to Avalonia. Expand single-file and batch inspection for SD contents, firmware, NAND, multipackages and MTP sources. Improve operation progress, batch history and log display.
+- Store program data alongside the Windows or Linux executable or AppImage in `NxFileViewerFork-Daten`. Offer to copy eligible existing data. On macOS, use `~/Library/Application Support/NxFileViewer Fork/` and copy existing data from inside the bundle on first launch, preserving destination files.
+- Standardize package names for AppImage, DMG, Explorer and firmware hashes. Display the application as **NxFileViewer Fork**. Tagged releases publish the Viewer, while the standalone LogViewer is available in the Actions archives.
+- Discover Viewer language files automatically. Use the shared translation keys for Info, feedback, polls and the system report dialog, with German, English, French and Spanish interface text.
+- Configure the supported platforms and package names for NSZ, NxNandManager, nscb_rust, NSCB Desktop and Kronos in `external-sources.json`.
+- Configure GitHub build and release architectures, package formats and .NET variants independently in the workflow settings and the Publish dialog. The prerelease matrix now includes packages without bundled .NET for Linux and macOS, plus direct macOS DMGs.
+- Let release builds select the Windows 4.0 transition updater, the legacy WPF ZIPs and the initial Avalonia ZIP layout independently.
+- Use Avalonia 12.2.0 for the applications and headless UI tests. Update the .NET SDK to 10.0.404, Microsoft.Extensions.Logging.Abstractions to 10.0.15, ZstdSharp.Port to 0.9.1 and SharpCompress to 0.50.12. Keep regular Dependabot updates for Logging.Abstractions and Pkcs on 10.x and skip SDK major upgrades.
+
+### Fixed
+
+- Report missing keys when no key file is found instead of failing with an empty path during batch checks. Improve warning and error contrast in the light log view.
+- Remove the obsolete Linux release check for the retired shortcut template.
+
+## [4.1.1] - 2026-11-23
+
+### Added
+
+- Choose between the blawar, luketanti and borntohonk TitleDB catalogs in Settings. blawar remains the default. The source list shows the latest catalog date for the selected region when available and keeps the last known date in the updater cache.
+- Add a stable public Support ID, copy/search actions and an optional display name for reports without GitHub. Include the Support ID in reports submitted with either sign-in method.
+- Extend reporting to bugs and feature requests, with independently selectable anonymized public log excerpts and unchanged private session-log uploads. Show receipt/status feedback when the companion service accepts a report before GitHub issue creation.
+- Add German/English in-app polls with shared votes, optional startup reminders, persistent **Not participating** and undo actions, and private free-text responses for suggestions. Respect server-configured participation, result visibility and reminder settings.
+- Add Windows ARM64 WPF viewer packages, with standard and self-contained variants, including update-manifest, workflow and download-badge support.
+- Add separate Discord release/prerelease webhook notifications after release publication.
+- Add experimental NUP support for individual files and batch scans under Settings â†’ Optional Features. Show base games, updates and DLC in the package overview with available metadata and icons.
 - Browse NUP contents under `base/`, `updates/<version>/` and `dlc/<title-id>/<index>/`, with the ExeFS and RomFS trees present in each package.
 - Verify the SHA-256 hashes of raw and Zstandard-compressed NUP files using the existing integrity commands in individual and batch views.
 - Register `.nup` for Windows Open with and add individual and batch open and verify actions to the Explorer context menu when NUP support is enabled. The Explorer package version is 1.0.5.0.
 - Add an issue-reporting dialog with an optional, editable log excerpt. The configured feedback service supports reports with or without a GitHub account, and the GitHub issue form is available as a fallback when the service is not configured.
 - Offer **Switch to 64-bit** in the Update Center on x64 Windows. The updater can install a compatible x64 package of the current version or a newer eligible release and retain the installed runtime distribution.
-
-## [4.1.1-beta1] - 2026-10-28
-
-### Added
-
 - Include an installed modern Explorer MSIX in general update checks and the Start update summary, comparing its independent package version and skipping Explorer release requests when the package is absent.
-
 - Add batch-wide Split and Merge actions for mixed NSP/NSZ/XCI/XCZ inputs. Preserve the source container family or choose NSP/XCI; merge by base game ID or across games. Offer temporary splitting of mixed-game containers when matching additional content is available.
 - Add primary/backup engine selections for compression/decompression (nscb_rust and nicoboss/nsz) and package operations (nscb_rust and Kronos). Retry a failed process or invalid output once with the selected backup in an isolated workspace.
-- Add output choices beside the source, in an action subdirectory, or in a custom typed/browsed directory. Configure defaults per action under Plugins → General. Successful package and compression summaries can open the generated files in Batch.
+- Add output choices beside the source, in an action subdirectory, or in a custom typed/browsed directory. Configure defaults per action under Plugins â†’ General. Successful package and compression summaries can open the generated files in Batch.
 - Add independent alphabetical sorting by base game title, keeping base content, updates and DLC together. Temporarily lock column sorting and restore the previous user sorting when disabled.
 - Add configurable direct launches for NSZ, NxNandManager, NSCB Desktop and Kronos, with the selected keys. Install NSCB Desktop alongside nscb_rust; launch Kronos through its interactive NSCB.bat/NSCB.exe starter and private Python runtime.
 - Centralize master-key CRC32 fingerprints and firmware mappings in src/config/master-keys.json, embedded at build time and validated before publishing.
@@ -70,16 +111,35 @@ Changes since the 4.1.1-beta2 prerelease.
 
 ### Changed
 
+- Include executable Linux launch scripts and a menu/desktop shortcut installer, also available from the viewer Info page. Preserve Unix executable bits when packaging on Windows.
+- Link issue reports to the latest stored system record through Support ID instead of sending duplicate system details with each new issue.
+- Accept confirmed GitHub sign-in from older reporting services that do not return the account name; show the missing name separately instead of blocking report submission.
+- Enable Support IDs on Linux using a hashed machine ID and a persistent user identity fallback; provide a persistent identity for macOS while preserving Windows identities.
+- Keep reporting without GitHub sign-in available during pending or failed sign-in; cancel the pending sign-in when choosing that action and guard against duplicate submissions.
+- Show the confirmed GitHub account name after sign-in and distinguish signed-in and unsigned report actions in the feedback dialog.
+- Separate GitHub sign-in from report submission: only enable the report button after confirmed sign-in, and send reports/logs only after the explicit send action.
+- Update SharpCompress to 0.50.11 in the WPF and Avalonia viewers.
+- Let x86 installations detect newer x64-only releases. Offer an explicitly confirmed switch on x64 Windows, report the Windows requirement on x86 Windows, and retain the selected runtime distribution and preview channel.
+- Keep the startup update summary focused on available updates, omitting routine saved-response notices.
+- Make NSCB Desktop's optional external GUI role distinct from the nscb_rust engine. Expose separate safe cleanup actions for NSZ download caches and old Kronos GUI sessions.
+- Share package-signature detection, package metadata and firmware-comparison logic between the WPF and Avalonia frontends.
 - Target .NET 10 across the application, log viewer, transition, packaging tools and tests. Standard ZIPs require .NET 10 Desktop Runtime; self-contained ZIPs include it.
 - Unify managed plugin storage: active.json contains current/previous paths; each version retains its metadata in installation.json. Automatically migrate legacy states, preserve migration backups and support rollback and old-version cleanup for NSZ, NxNandManager, nscb_rust, Kronos and NSCB Desktop.
 - Display installed release versions or a short Kronos commit in Updates. Preserve full commits and available executable/source digests in installation metadata.
 - Group plugin settings into General, Compress / Decompress, experimental Merge / Split / Convert, and NxNandManager. Apply the compression feature switch to both engines; offer initial installation beside paths and keep update/rollback/cleanup actions under Updates.
-- Keep Show multipackages separately (:1, :2, …) independent of game-family sorting. Persist normal column sorting and document checkbox defaults and UI locations in default-settings.json.
+- Keep Show multipackages separately (:1, :2, â€¦) independent of game-family sorting. Persist normal column sorting and document checkbox defaults and UI locations in default-settings.json.
 - Extend classic and modern Explorer package actions to compressed and mixed selections. Explorer extension 1.0.4.0 dynamically hides disabled optional actions; subsequent saved feature changes require no new MSIX.
 - Publish validated Merge/Split results directly into the selected directory instead of GUID-named result folders, while retaining private staging and recovery data when publication fails.
 
 ### Fixed
 
+- Speed up default-settings validation on network drives by reading known enum sources directly and caching each type, rather than repeatedly scanning the whole project and build-output directories.
+- Use Windows ZIP packaging in both Windows PowerShell 5.1 and PowerShell 7 instead of requiring a Unix `zip` command on Windows.
+- Prevent optional SDK Git-metadata queries from interrupting local Release builds on SMB shares or mapped network drives. CI source-control metadata and explicit build overrides remain enabled.
+- Restore old-version cleanup for application and managed-plugin layouts while protecting active installations, keys, locked files and pending/failed recovery data.
+- Correct dark-theme labels in reporting/polls and localize the added community/settings interfaces. Remove the poll window's web-overview button.
+- Restore transition-updater compilation with the shared GitHub response-notice API.
+- Read complete package signatures even when a stream returns short reads, preserving NSP/NSZ, XCI/XCZ and NRO detection.
 - Avoid recursive NCA ID formatting with newer Span overload resolution by converting byte spans directly to hexadecimal.
 - Honor the selected compression engine for decompression and Explorer actions, including backup selection. Keep source and output integrity checks enabled; remove the automatic stable-plugin-update checkbox before conversion and retain manual updates and on-demand initial installation.
 - Restore managed plugin paths after moving the application directory without replacing explicitly selected manual executables.
@@ -105,7 +165,6 @@ Changes since the 4.1.1-beta2 prerelease.
 - Add Open in Explorer as the first batch context-menu action, selecting the source file or outer archive when available.
 - Add current-user Windows file associations for NSP/NSZ/XCI/XCZ/NRO through an embedded native launcher, preserving existing defaults and refreshing installed launchers when needed.
 - Add application rollback with confirmation and restart. Offer confirmed cleanup of old managed plugin versions and successful application-update directories while protecting active/custom files, keys, linked or locked directories and pending/failed updates.
-- Add a standalone LogViewer with file groups, multiline exceptions, text/severity/RAM filters, virtualized rendering and reload. Publish separate x64/x86 standard and self-contained ZIPs; support Publish.ps1 -LogViewerOnly.
 - Add offline Credits and license texts to Info, including library versions and verified per-file icon provenance. Existing artwork remains unchanged; individual third-party icon authors/licenses remain unverified.
 
 ### Changed
@@ -117,7 +176,7 @@ Changes since the 4.1.1-beta2 prerelease.
 - Distinguish external NxNandManager/NSZ GUI launches on Start and supply active keys through an isolated temporary environment, respecting the NAND BIS-key override.
 - Sort combined package values independently of package order by default, with an option to retain source order. Sort versions numerically and show all contained content types and the highest known permission risk without treating missing program metadata as safe.
 - Require confirmation before resetting batch filters/sorting or column layout. Improve overview field order, column help, Integrity/ACID explanations, and monitor-aware resizable themed help windows.
-- Make merge, split and NSP/XCI conversion experimental opt-in features, disabled by default and enabled in Settings → Features after restart.
+- Make merge, split and NSP/XCI conversion experimental opt-in features, disabled by default and enabled in Settings â†’ Features after restart.
 - Use integrated Trace as the sole switch for passive RAM/GC and batch CSV diagnostics. Write new CSVs to Logs/Diagnostics in the application folder; leave previous AppData captures in place.
 - Remove the legacy memory-diagnostic launcher, comparison experiments, unused preview/navigation bookkeeping, the unused renaming-page logger and redundant fields, wrappers and Win32 declarations. Move the remaining test-only logger into the test project.
 
@@ -144,7 +203,7 @@ Changes since the 4.1.1-beta2 prerelease.
 - Add an optional NxNandManager plugin with verified managed downloads, manual updates and rollback, custom EXE/BIS-key settings, and a NAND workspace for dump information and partition export. It can reuse BIS keys from the viewer's active prod.keys; CLI work is cancellable, and staged exports preserve encryption and never overwrite existing files.
 - Recognize NAND signatures and named encrypted-partition candidates in individual/batch mode and ZIP/7z archives, retaining split-dump siblings during extraction. Show NAND details and exclude these entries from NCA verification and game-package actions.
 - Support ZIP/7z archives in individual and batch mode, including nested archives up to eight levels and mixed game/firmware contents. Individual mode offers an entry selector and retains extraction/content models until close or reopen. Batch types and CSV identify archive origin; archive members are excluded from conversion, move and rename actions.
-- Verify firmware folders and archives by NCA size and SHA-256 without keys. Identify firmware versions and renamed/shared individual NCAs; report missing, changed, additional, duplicate and incorrectly named files without changing sources. Renamed files show actual → expected names instead of being counted as both missing and extra.
+- Verify firmware folders and archives by NCA size and SHA-256 without keys. Identify firmware versions and renamed/shared individual NCAs; report missing, changed, additional, duplicate and incorrectly named files without changing sources. Renamed files show actual â†’ expected names instead of being counted as both missing and extra.
 - Fetch current firmware references from GitHub for detected or explicitly selected firmware, with local offline fallback. Explicit offline updates retain the previous reference folder as a backup; ordinary game scans make no firmware-reference request.
 - Add a central update check for NxFileViewer, installed managed plugins, regional/fallback TitleDB catalogs and firmware hash references. Forced TitleDB refresh validates catalogs before replacement and clears cached title responses; local refresh dates and local/online firmware versions are displayed.
 - Add optional automatic startup checks and verified application download/install/restart, with SHA-256, full product-version and architecture checks, backup and early-start recovery. Preserve keys, settings and plugins. Published pre-releases require explicit opt-in; stable-only remains the default.
@@ -154,7 +213,7 @@ Changes since the 4.1.1-beta2 prerelease.
 - Parse main.npdm and display permission levels, raw filesystem masks, authorized services and ACID signature state. Classifications consider filesystem service access and are shown for base titles and updates. Localized tooltips explain structure, permissions and separate NCA header signature results following Nx Game Info.
 - Extend the title overview with base title ID, required master-key revision/key generation, minimum application version for DLC and NCA distribution type.
 - Add selectable batch overview columns, sorting/reordering, combined search/type/integrity/naming filters and reset controls. CSV exports the filtered, sorted results with metadata and naming diagnostics; column choices persist during the current session.
-- Save the last five batch sessions and resume interrupted work using source fingerprints; history can be disabled in Settings → Program. Historical game overviews show persisted metadata even when package/archive sources are unavailable.
+- Save the last five batch sessions and resume interrupted work using source fingerprints; history can be disabled in Settings â†’ Program. Historical game overviews show persisted metadata even when package/archive sources are unavailable.
 - Add renaming and batch naming result tables, naming checks, proposed paths/status/error columns, an optional target directory and relative pattern subfolders without overwriting occupied targets. Individual checks show a status dialog; individual renaming requires Yes/Cancel confirmation.
 - Add NSZ Automatic/Solid/Block modes and block sizes from 16 KiB to 4 GiB. Conversion verifies source and output, uses the viewer's active prod.keys, offers replacement/numbering/cancellation for existing output, and optionally deletes sources only after successful verification.
 - Validate prod.keys and title.keys for malformed lines, missing master-key revisions, known master-key CRC32 values through master_key_16, and structurally valid Rights ID/title-key pairs. Estimate the newest supported content firmware and report revisions that cannot yet be validated or mapped.
@@ -162,16 +221,16 @@ Changes since the 4.1.1-beta2 prerelease.
 - Add anonymous FTP support and editable Sphaira FTP presets to the HTTP/HTTPS key downloader, with a shared IP/hostname and {IP} URL templates. Downloads can target custom paths or the program folder and compare existing/incoming validation before replacement.
 - Optionally save missing ticket keys to title.keys without duplicates or overwriting conflicts; disabled by default.
 - Offer Tinfoil, regional GitHub TitleDB with offline cache, NLib API and custom title metadata sources, with independently selectable title websites.
-- Write immediately flushed UTF-8 session logs with exception details, redacted key values and configurable retention of 1–100 launches (default 5).
+- Write immediately flushed UTF-8 session logs with exception details, redacted key values and configurable retention of 1â€“100 launches (default 5).
 
 ### Changed
 
 - Consolidate navigation into one window with Start, File check, Batch check, Renaming, NAND, Settings, Log and Info tabs. Retain results and drafts while switching pages; Settings Apply/Cancel no longer closes a separate window.
 - Place NAND after Renaming and add a Start shortcut with a RAM-style icon. The second Start button row opens installed NxNandManager/NSZ GUI builds without downloading them. Start lists only available updates; Settings shows one complete update-check result.
-- Organize Settings into Program, Naming settings, Updates and Plugins sections. Keep plugin/general drafts independent; installation/update/rollback actions are under Settings → Updates. Group the three key/ticket checkboxes beside the download controls.
+- Organize Settings into Program, Naming settings, Updates and Plugins sections. Keep plugin/general drafts independent; installation/update/rollback actions are under Settings â†’ Updates. Group the three key/ticket checkboxes beside the download controls.
 - Restrict navigation to the active page and Log during background work, support cancelling unfinished single-file loads, and make Log follow new messages automatically. Start maximized on first launch while respecting saved placement.
 - Combine batch scanning/verification and per-row actions; arrange filter checkboxes and action buttons consistently. Automatically select the appropriate Overview/Firmware/NAND details tab, while allowing manual tab selection. Add horizontal scrolling with Shift + mouse wheel and full-text cell/header tooltips.
-- Move naming options to Settings → Naming settings, keep pattern/replacement sections visible, and remove the renaming output divider. Restore tinfoil.media presets with availability hints while preserving custom URLs.
+- Move naming options to Settings â†’ Naming settings, keep pattern/replacement sections visible, and remove the renaming output divider. Restore tinfoil.media presets with availability hints while preserving custom URLs.
 - Copy active key files to .switch with replacement confirmation and validation comparisons, retaining source files. Remove empty program subdirectories on exit while preserving files, links and private test/development directories.
 - Cache reconstructed compressed sizes and use queue-based tree traversal to avoid repeated scans and quadratic list shifting. Update README and supporting documentation for the final interface and release variants.
 

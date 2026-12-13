@@ -2,6 +2,8 @@
 
 [English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/SD-and-MTP) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-SD-and-MTP)
 
+> Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
+
 # Homebrew, SD-Karten und MTP
 
 ## Homebrew
@@ -29,6 +31,8 @@ Installierte SD-Inhalte lassen sich nicht über normale Paketaktionen umbenennen
 verschieben oder konvertieren.
 
 ## Sphaira-MTP mit Cache
+
+Unter 64-Bit-Linux und macOS verwendet der Import libmtp. Installiere die libmtp-Laufzeit deiner Distribution oder auf macOS `brew install libmtp`. Der experimentelle Direktmodus ist unter Windows verfügbar.
 
 MTP in Sphaira starten, USB verbinden und im Viewer Sphaira auswählen. Gerät,
 microSD, Contents, Datei oder Ordner wählen. Unterstützte Inhalte werden in

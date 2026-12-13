@@ -2,6 +2,8 @@
 
 [English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Logging) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Logging)
 
+> Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
+
 # Protokollierung
 
 Die allgemeine Mindeststufe wird in den Einstellungen gewählt. Unter Plugins →

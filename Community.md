@@ -2,13 +2,11 @@
 
 [English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Community) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Community)
 
-# Feedback, polls and usage statistics
+# Feedback, polls and system reports
 
 [Documentation index](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Documentation) · [Logging](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Logging) · [Application updates](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Application-updates)
 
-These features belong to the WPF viewer. They require a compatible, separately
-deployed HTTPS companion service configured in the application settings. The
-experimental Avalonia viewer does not yet provide these community features.
+The Viewer provides these features through a compatible HTTPS companion service configured in the application settings.
 
 ## Bugs and feature requests
 
@@ -17,6 +15,8 @@ reproduce it, or explain the desired feature. The published issue is public: rem
 personal information from its title and description.
 
 Choose GitHub authorization in the browser or report without a GitHub account.
+Submitting a report from the app requires a reachable reporting service. Reports with or without GitHub sign-in include system details in the protected admin archive, independently of the system reports setting. You can also create an issue manually on GitHub outside the app.
+
 An optional name for unsigned reports is public. The app shows its stable public
 **Support ID**; you can copy it or search your GitHub issues by that ID. Both report
 methods include it. Browser authorization confirms each report; the app does not
@@ -71,28 +71,34 @@ The app uses its stable installation-derived identity; browsers use a separate
 session identity, so they do not share a vote or refusal. Changing language does
 not change either identity.
 
-## Usage statistics
+## System reports
 
 The first-start explanation appears when no valid choice is saved. It describes
-what is collected and its purpose. Reporting is enabled by default: **Keep enabled**,
-closing the dialog, Esc and expiry of the visible ten-second countdown all save the
-enabled choice. **Disable** saves a disabled choice. The setting remains editable
-under Settings → Program; a saved choice is not replaced on later starts.
-
-At startup, enabled reporting sends an installation-derived identity, app/build
-version, OS/platform, process and OS architecture, WPF/Avalonia identifier, runtime
-distribution/version and runtime ID. It sends at most once per UTC day and immediately
-after a build-version change. An offline service does not prevent normal startup.
-The WPF client currently uses a locally derived Windows-installation identity;
-no raw Windows ID is uploaded. The stable identity is technically pseudonymous and
-can be linked internally to support reports. Names, file paths/content and session
-logs are not part of usage reporting.
+which system details are collected for compatibility testing and update planning.
+The statistics show which operating systems, architectures, .NET runtimes, app
+versions and delivery types are in use. Docker runs are counted as `docker`.
+The app does not track time spent using it. The initial
+dialog waits for an explicit **Enable** or **Disable** response, without a timer.
+Closing or pressing Esc does not select an answer. Once a choice is saved, the
+dialog does not appear again, including after updates. The optional report setting
+remains editable under Settings → Program through **Disable system report**.
+When system reports are enabled, an additional report is sent at the first startup
+after seven days. Changing the option is reflected in the next report. Failed
+reports are retried on a subsequent startup; reporting does not prevent startup.
+Windows uses its existing installation identity, Linux uses its machine ID and a
+persistent user identity is available as a fallback (also for macOS). Docker uses
+the persistent identity from its `viewer-data` volume. Only a hash is transmitted.
+The stable identity links reports to the same Support ID.
+Names, file paths/content and session logs are not part of statistics. New issue
+submissions contain the participant identity instead of repeating system details;
+the admin archive shows the latest system record linked through that Support ID.
 
 The service aggregates active identities over a configurable period (for example
 30, 60, 90 or 120 days). Public badges and charts show totals, distributions and
 history. Individual Support IDs, names, reports, private logs and usage mappings
-remain behind admin authentication. No report is not proof that a user disabled
-statistics: the app may simply have been offline or unused.
+remain behind admin authentication. The admin UI distinguishes standard reports, additional system reports and the
+reported preference. Missing reports may mean the app was offline or unused;
+preferences of older clients are shown as unknown.
 
 ## Companion administration and deployment
 

@@ -12,7 +12,7 @@ Checks load current JSON references from [the repository's firmware hashes](http
 
 On network or validation failure, locally installed `Plugins/fwhashes/*.json` references provide an explicitly reported offline fallback. Local references are optional. If neither source is available, firmware candidates remain visible with an unavailable-reference error; game checks continue.
 
-Development builds include references. Published application ZIPs exclude them: extract `NxFileViewerFork_v<version>_firmware-hashes.zip` beside the executable to install `Plugins/fwhashes/*.json`. The same add-on works with x64 and x86.
+Development builds include references. Published application ZIPs exclude them: extract `NxFileViewerFork.FirmwareHashes_v<version>.zip` beside the executable to install `Plugins/fwhashes/*.json`. The same add-on works with x64 and x86.
 
 ## Matching and integrity
 
@@ -36,7 +36,7 @@ Direct ZIP firmware hashing can read entries without extraction; navigating mixe
 
 **Check online hashes** loads and validates references in memory and reports their count. It does not verify firmware files or save references.
 
-**Update offline hashes** explicitly downloads and validates the complete reference set before replacing local `Plugins/fwhashes`. The previous folder remains as `Plugins/fwhashes-backup-<id>`. Download failures, validation errors and cancellation before publication retain the current set. Normal firmware checks still prefer fresh online references.
+**Update offline hashes** explicitly downloads and validates the complete reference set before replacing local `Plugins/fwhashes`. The previous set is kept temporarily during replacement and removed once the new set is in place. Download failures, validation errors and cancellation before publication retain the current set. Normal firmware checks still prefer fresh online references.
 
 See [reference maintenance](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Firmware-reference-maintenance) for database generation.
 
