@@ -1,6 +1,6 @@
 <!-- German wiki text: edit .nxfileviewer-wiki-de.json in the wiki repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Community) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Community)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Community) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Community)
 
 > Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
 
@@ -87,5 +87,5 @@ Sitzungsgrenzen, Anmeldelimits und Wiederherstellungscodes sind vorgesehen.
 
 Das System startet mit einer neuen leeren SQLite-/MariaDB-Datenbank, ohne Übernahme
 alter Testdaten. Private Dateien, Schlüssel und Datenbanken bleiben außerhalb des
-öffentlichen Webroots. Die einzige vollständige [Webdienst-Anleitung](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/tools/feedback/README.md)
+öffentlichen Webroots. Die einzige vollständige [Webdienst-Anleitung](https://github.com/sandmaennchen5/NXForge/blob/master/tools/feedback/README.md)
 bleibt beim Begleitdienst. Ein App-Update lädt diese Webseite nicht automatisch hoch.

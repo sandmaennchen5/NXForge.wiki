@@ -1,6 +1,6 @@
 <!-- Generated from docs/Memory-diagnostics.md; edit the source repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Memory-diagnostics) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Memory-diagnostics)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Memory-diagnostics) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Memory-diagnostics)
 
 # Batch memory diagnostics
 

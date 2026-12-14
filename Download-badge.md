@@ -1,12 +1,12 @@
 <!-- Generated from .github/Download-badge.md; edit the source repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Download-badge) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Download-badge)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Download-badge) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Download-badge)
 
 # Download badge
 
-[The workflow](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/.github/workflows/update-download-badge.yml) generates fresh Shields JSON every six
+[The workflow](https://github.com/sandmaennchen5/NXForge/blob/master/.github/workflows/update-download-badge.yml) generates fresh Shields JSON every six
 hours or on manual dispatch. It publishes the file to the webspace over FTPS without
-writing to the repository. The README badge reads its data via Shields from `https://nxfile.sandmaennchen5.de/downloads.json`.
+writing to the repository. The README badge reads its data via Shields from `https://nxforge.sandmaennchen5.de/downloads.json`.
 
 ## All-inkl webspace setup
 
@@ -18,7 +18,7 @@ as the HBStore workflow:
 | `FTPS_HOST` | All-inkl FTP hostname from KAS, without a protocol or port |
 | `FTPS_USER` | FTP username |
 | `FTPS_PASSWORD` | FTP account password |
-| `FTPS_SERVER_DIR` | FTP path for the document root of `nxfile.sandmaennchen5.de`, relative to the FTP account root or absolute within its FTP view |
+| `FTPS_SERVER_DIR` | FTP path for the document root of `nxforge.sandmaennchen5.de`, relative to the FTP account root or absolute within its FTP view |
 
 Use the NxFileViewer directory for `FTPS_SERVER_DIR`. The workflow uses explicit
 FTPS on port 21, verifies the server certificate, uploads to a temporary file,
@@ -27,7 +27,7 @@ generated file. Run **Update Download Badge** manually to verify the configurati
 
 ## Counted downloads
 
-The [asset filter](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/.github/scripts/update_download_badge.py) includes published releases and betas
+The [asset filter](https://github.com/sandmaennchen5/NXForge/blob/master/.github/scripts/update_download_badge.py) includes published releases and betas
 from GitHub and Forgejo, with and without bundled .NET:
 
 - Versioned Windows viewer ZIPs for x64, x86 and ARM64.

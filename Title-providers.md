@@ -1,6 +1,6 @@
 <!-- Generated from docs/Title-providers.md; edit the source repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Title-providers) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Title-providers)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Title-providers) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Title-providers)
 
 # Title metadata and website sources
 

@@ -1,6 +1,8 @@
 <!-- German wiki text: edit .nxfileviewer-wiki-de.json in the wiki repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Firmware-reference-maintenance) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Firmware-reference-maintenance)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Firmware-reference-maintenance) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Firmware-reference-maintenance)
+
+> Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
 
 # Firmware-Referenzen pflegen
 
@@ -38,4 +40,4 @@ nur eine Vorlage; GitHub erkennt Workflows im Stammverzeichnis .github/workflows
 Der Viewer nutzt die Referenzen zum Prüfen, nicht zum Verteilen oder Herunterladen
 von Firmware selbst. Die normalen Programm-ZIPs enthalten die Firmware-Hashes
 nicht; ein gesondertes Zusatzpaket beziehungsweise Online-Referenzen übernehmen
-diese Aufgabe. Siehe [Firmware-Prüfung](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Firmware-verification).
+diese Aufgabe. Siehe [Firmware-Prüfung](https://github.com/sandmaennchen5/NXForge/wiki/DE-Firmware-verification).

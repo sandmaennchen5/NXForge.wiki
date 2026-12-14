@@ -1,10 +1,10 @@
 <!-- Generated from docs/LogViewer.md; edit the source repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/LogViewer) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-LogViewer)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/LogViewer) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-LogViewer)
 
-# NxFileViewer Fork LogViewer
+# NXForge LogViewer
 
-A standalone Windows viewer for diagnostic logs. NxFileViewer, plugins and key
+A standalone Windows viewer for diagnostic logs. NXForge, plugins and key
 files are not required. Extract the ZIP and run `NxFileViewerFork.LogViewer.exe`.
 Self-contained packages include .NET; standard packages require .NET 10 Desktop Runtime.
 
@@ -35,5 +35,5 @@ For a specific platform use `-AvaloniaLogViewer -AvaloniaRuntimeIdentifiers win-
 Packages use the name `NxFileViewerFork.LogViewer_v<VERSION>_<RID>-with-net.zip`
 or `NxFileViewerFork.LogViewer_v<VERSION>_<RID>-without-net.zip`.
 
-The project is `src/NxFileViewer.LogViewer/NxFileViewer.LogViewer.csproj`.
-See [development and publishing](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Development) for more build targets.
+The project is `src/NXForge.LogViewer/NXForge.LogViewer.csproj`.
+See [development and publishing](https://github.com/sandmaennchen5/NXForge/wiki/Development) for more build targets.

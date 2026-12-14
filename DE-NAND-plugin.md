@@ -1,6 +1,6 @@
 <!-- German wiki text: edit .nxfileviewer-wiki-de.json in the wiki repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/NAND-plugin) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-NAND-plugin)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/NAND-plugin) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-NAND-plugin)
 
 > Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
 

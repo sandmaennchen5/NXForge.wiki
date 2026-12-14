@@ -1,6 +1,6 @@
 <!-- German wiki text: edit .nxfileviewer-wiki-de.json in the wiki repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Renaming) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Renaming)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Renaming) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Renaming)
 
 # Benennungsmuster und Umbenennen
 
@@ -68,5 +68,5 @@ Rechtsklick funktioniert für einzelne oder mehrere markierte Dateien. Umbenenne
 erhält die vorhandenen Bestätigungen; nicht geeignete Archiv-/Firmwareeinträge
 werden nicht verarbeitet. Die Namensprüfung ist unabhängig von der Hash-Prüfung.
 
-Der eingebettete Katalog unter [src/config](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Configuration) legt die
+Der eingebettete Katalog unter [src/config](https://github.com/sandmaennchen5/NXForge/wiki/DE-Configuration) legt die
 Standards fest. Gespeicherte Benutzerwerte haben weiterhin Vorrang.

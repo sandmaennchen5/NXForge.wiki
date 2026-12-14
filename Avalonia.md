@@ -1,27 +1,27 @@
 <!-- Generated from docs/Avalonia.md; edit the source repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Avalonia) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Avalonia)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Avalonia) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Avalonia)
 
 # Avalonia applications
 
-[Documentation index](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Documentation) · [Installation and data paths](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Installation) · [Development and publishing](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Development)
+[Documentation index](https://github.com/sandmaennchen5/NXForge/wiki/Documentation) · [Installation and data paths](https://github.com/sandmaennchen5/NXForge/wiki/Installation) · [Development and publishing](https://github.com/sandmaennchen5/NXForge/wiki/Development)
 
 The Viewer and LogViewer use Avalonia. Release packages target Windows, Linux and macOS. Windows Explorer integration and some external tools require Windows.
 
 ## Applications and settings
 
-- Viewer project: `src/NxFileViewer/NxFileViewer.csproj`; Windows executable: `NxFileViewerFork.exe`.
+- Viewer project: `src/NXForge/NXForge.csproj`; +`NxFileViewerFork.exe`.
 
-Release ZIPs use `NxFileViewerFork_v<version>_<runtime>-with-net.zip` or `NxFileViewerFork_v<version>_<runtime>-without-net.zip`. ZIPs containing a native AppImage or DMG add `-appimage` or `-dmg` before `.zip`.
+Regular release ZIPs use NXForge_v<version>_<runtime>-with-net.zip or NXForge_v<version>_<runtime>-without-net.zip. Linux AppImage ZIPs use .AppImage.zip, macOS app ZIPs use .app.zip, and macOS disk images use .dmg. Compatibility releases retain the filenames expected by older updaters.
 
 For a release that switches installed WPF copies to Avalonia, run `Publish.ps1 -Version <version> -Extras CompatibilityWpf41 UpdateManifest` after building the Avalonia Windows ZIPs. This creates compatibility aliases for x64, x86 and ARM64 and writes the update manifests. The legacy WPF updater selects the alias and reads the new entry point from its package manifest. Run `-Extras UpdateManifest` without migration aliases for later releases once that upgrade path is no longer needed.
-- LogViewer project: `src/NxFileViewer.LogViewer`; Windows executable: `NxFileViewerFork.LogViewer.exe`.
-- Viewer preferences are stored in `NxFileViewerFork.settings.json`. Shared settings use the WPF layout and Avalonia-specific preferences are stored under `AvaloniaPreferences`. Avalonia reads the previous settings filenames for migration.
+- LogViewer project: `src/NXForge.LogViewer`; +`NXForge.LogViewer.exe`.
+- Viewer preferences are stored in `NXForge.settings.json`. Shared settings use the WPF layout and Avalonia-specific preferences are stored under `AvaloniaPreferences`. Avalonia reads the previous settings filenames for migration.
   beside the executable. Existing WPF preferences can supply the initial settings.
 
 ## Data directory on Windows and Linux
 
-The Viewer stores data in `NxFileViewerFork-Daten` next to the executable or
+The Viewer stores data in `NXForge-Data` next to the executable or
 AppImage. Existing installations with program data directly beside the
 executable keep using that directory until the new data folder exists.
 
@@ -34,8 +34,8 @@ data folders in the user's data directory are also considered as sources.
 ## Build and test publishing
 
 ```powershell
-dotnet build src/NxFileViewer/NxFileViewer.csproj -c Release
-dotnet build src/NxFileViewer.LogViewer/NxFileViewer.LogViewer.csproj -c Release
+dotnet build src/NXForge/NXForge.csproj -c Release
+dotnet build src/NXForge.LogViewer/NXForge.LogViewer.csproj -c Release
 ```
 
 The Viewer's Info page and session log show the package type and build identity. The source ID comes from the actual application inputs, including local edits. Committing the same inputs leaves that ID unchanged. The Git commit can change, and the checkout is marked dirty when a local status check detects uncommitted changes. A source snapshot without Git metadata still has a source ID. The web admin displays the same build identity when it receives a system report.
@@ -84,7 +84,7 @@ must be writable by the user. Debug/non-single-file builds use manual updates.
 
 On Linux, an AppImage uses the same update page. It selects the matching standalone
 AppImage from the release, verifies its SHA-256, and replaces the running AppImage
-at its existing path. Desktop shortcuts and the adjacent `NxFileViewerFork-Daten`
+at its existing path. Desktop shortcuts and the adjacent `NXForge-Data`
 directory continue to work. The parent directory must be writable.
 
 macOS releases provide the app bundle in both a direct `.dmg` and an `.app.zip`.

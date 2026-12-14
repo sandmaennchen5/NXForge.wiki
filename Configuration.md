@@ -1,6 +1,6 @@
 <!-- Generated from src/config/README.md; edit the source repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Configuration) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Configuration)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Configuration) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Configuration)
 
 # Configuration
 
@@ -8,12 +8,12 @@ Documentation for the four configuration files lives alongside them in this dire
 
 | File | Contents | Documentation |
 | --- | --- | --- |
-| [default-settings.json](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/src/config/default-settings.json) | General defaults and checkbox states | [Default settings](#default-settings) |
-| [naming-presets.json](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/src/config/naming-presets.json) | Naming presets and character replacement | [Naming presets](#naming-presets) |
-| [package-manifest.json](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/src/config/package-manifest.json) | Update sources, timeouts and migrations | [Update configuration](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Update-sources) |
-| [external-sources.json](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/src/config/external-sources.json) | Plugin, firmware, Explorer and online-service sources | [External sources](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Update-sources#external-component-and-online-service-sources) |
+| [default-settings.json](https://github.com/sandmaennchen5/NXForge/blob/master/src/config/default-settings.json) | General defaults and checkbox states | [Default settings](#default-settings) |
+| [naming-presets.json](https://github.com/sandmaennchen5/NXForge/blob/master/src/config/naming-presets.json) | Naming presets and character replacement | [Naming presets](#naming-presets) |
+| [package-manifest.json](https://github.com/sandmaennchen5/NXForge/blob/master/src/config/package-manifest.json) | Update sources, timeouts and migrations | [Update configuration](https://github.com/sandmaennchen5/NXForge/wiki/Update-sources) |
+| [external-sources.json](https://github.com/sandmaennchen5/NXForge/blob/master/src/config/external-sources.json) | Plugin, firmware, Explorer and online-service sources | [External sources](https://github.com/sandmaennchen5/NXForge/wiki/Update-sources#external-component-and-online-service-sources) |
 
-General user guides remain under [docs](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Documentation).
+General user guides remain under [docs](https://github.com/sandmaennchen5/NXForge/wiki/Documentation).
 
 ## Default settings
 
@@ -26,12 +26,12 @@ invalid choices and out-of-range numbers.
 - `RenamingOptions`: renaming preferences.
 - `true` means a checkbox is **checked**; `false` means **unchecked**.
 - Selectors use enum names such as `System`, `Auto`, `Rust` and `Information`.
-- Keys correspond to properties in `NxFileViewerFork.settings.json`.
+- Keys correspond to properties in `NXForge.settings.json`.
 
 ## Precedence
 
 1. Embedded defaults are loaded first.
-2. Local `NxFileViewerFork.settings.json` values override those defaults, including
+2. Local `NXForge.settings.json` values override those defaults, including
    explicitly saved `false` values.
 3. Missing properties retain their defaults.
 4. **Reset** restores embedded defaults; **Apply** saves the change.

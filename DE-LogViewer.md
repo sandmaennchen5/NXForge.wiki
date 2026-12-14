@@ -1,6 +1,8 @@
 <!-- German wiki text: edit .nxfileviewer-wiki-de.json in the wiki repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/LogViewer) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-LogViewer)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/LogViewer) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-LogViewer)
+
+> Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
 
 # Eigenständiger LogViewer
 
@@ -37,8 +39,8 @@ Im Stamm des Hauptrepositories:
 
 Damit entstehen x64-/x86-ZIPs mit und ohne Runtime. Ohne Auswahl enthält der
 normale Publish-Aufruf diese Pakete ebenfalls; -SkipLogViewer lässt sie aus.
-Einzelne EXE-Varianten beschreibt die [Build-Anleitung](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Development).
+Einzelne EXE-Varianten beschreibt die [Build-Anleitung](https://github.com/sandmaennchen5/NXForge/wiki/DE-Development).
 
 ## Aktuelle Ausgabe
 
-Der eigenständige LogViewer verwendet Avalonia. Unter Windows heißt die ausführbare Datei `NxFileViewerFork.LogViewer.exe`. Siehe [Avalonia-Anwendungen](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Avalonia).
+Der eigenständige LogViewer verwendet Avalonia. Unter Windows heißt die ausführbare Datei `NxFileViewerFork.LogViewer.exe`. Siehe [Avalonia-Anwendungen](https://github.com/sandmaennchen5/NXForge/wiki/DE-Avalonia).

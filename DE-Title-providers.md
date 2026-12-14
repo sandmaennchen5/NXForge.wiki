@@ -1,6 +1,6 @@
 <!-- German wiki text: edit .nxfileviewer-wiki-de.json in the wiki repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Title-providers) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Title-providers)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Title-providers) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Title-providers)
 
 > Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
 

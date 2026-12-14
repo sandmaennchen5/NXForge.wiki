@@ -1,6 +1,6 @@
 <!-- Generated from docs/PACKAGE_ENGINES.md; edit the source repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/PACKAGE_ENGINES) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-PACKAGE_ENGINES)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/PACKAGE_ENGINES) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-PACKAGE_ENGINES)
 
 # Package engines
 
@@ -194,6 +194,6 @@ The Start-page Kronos button launches the interactive NSCB.bat console (NSCB.exe
 
 Result files are published directly into the selected output directory, without public NXFV-Merge-/NXFV-Split- GUID folders. Choose next to the source, an action subdirectory or a custom path. Merge uses the first original source as its source-relative destination; Split resolves its destination per source. Existing files are never overwritten by package publication. If publication fails, validated files and recovery information are retained. The success dialog offers **Open in Batch** for newly produced files.
 
-Managed version pointers, per-version metadata and automatic migration use the [shared plugin version storage](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Plugin-version-storage).
+Managed version pointers, per-version metadata and automatic migration use the [shared plugin version storage](https://github.com/sandmaennchen5/NXForge/wiki/Plugin-version-storage).
 
 The original NSCB launchers and zconfig are copied into the private session; original plugin settings and keys remain intact. Only the session key copy is removed when the launcher exits. Results remain in the session directory.

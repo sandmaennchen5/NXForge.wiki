@@ -1,6 +1,6 @@
 <!-- Generated from docs/Batch-history.md; edit the source repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Batch-history) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Batch-history)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Batch-history) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Batch-history)
 
 # Batch history and resume
 

@@ -1,6 +1,6 @@
 <!-- Generated from docs/NSZ-plugin.md; edit the source repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/NSZ-plugin) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-NSZ-plugin)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/NSZ-plugin) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-NSZ-plugin)
 
 # Plugin nicoboss/nsz
 
@@ -23,7 +23,7 @@ Right-click a batch row to open it in single-file mode, convert it, open its tit
 - **Settings → Updates → Plugins → nicoboss/nsz → Install / update…** fetches the latest stable GitHub release, excluding drafts and prereleases. Initial conversion also installs the plugin when needed.
 - Files are stored in `Plugins/NSZ` next to `NxFileViewer.exe`. The application directory must be writable for installation and updates. Managed paths in `active.json` are relative so the application can be moved with its plugin. AppData installations are not read, imported or used as a fallback. Install the plugin in the program directory. Custom executable paths remain unchanged.
 - The updater selects the official Windows x64 or ARM64 CLI asset, validates the SHA-256 digest published by GitHub, and runs `--help` with a timeout to check the required options. Only then is the active-version pointer replaced. This is a CLI compatibility check, not a conversion test against every game.
-- Installed plugins are not checked for stable updates before conversion. Use the manual update action under Updates. A missing plugin is still installed on demand. Existing saved NszCheckUpdates values are ignored. See [update checks](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Application-updates#request-cache-and-github-limits) for caching and API limits.
+- Installed plugins are not checked for stable updates before conversion. Use the manual update action under Updates. A missing plugin is still installed on demand. Existing saved NszCheckUpdates values are ignored. See [update checks](https://github.com/sandmaennchen5/NXForge/wiki/Application-updates#request-cache-and-github-limits) for caching and API limits.
 - The previous installed version remains available through **Use previous version**. Rolling back turns off automatic update checks so the next conversion keeps that version.
 - **Settings → Plugins → Compress / Decompress** controls compression level (1–22, default 18) and an optional custom executable. Managed installations display and save their active executable path. An external custom executable is checked for compatibility and is never automatically replaced. Installation is offered next to an empty path only when no installation exists; updates, rollback and cleanup are under Updates.
 - If an update check fails and a compatible version is already installed, the viewer logs a warning and continues with that version. A failed initial installation prevents conversion.
@@ -118,7 +118,7 @@ Each action offers **Next to source**, **Subdirectory for each action** and **Cu
 
 A successful summary includes **Open in Batch** for the generated files. Source verification, output verification and source read locking remain active. The removed option concerned automatic plugin-update checks, not file verification.
 
-Managed version pointers, per-version metadata and automatic migration use the [shared plugin version storage](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Plugin-version-storage).
+Managed version pointers, per-version metadata and automatic migration use the [shared plugin version storage](https://github.com/sandmaennchen5/NXForge/wiki/Plugin-version-storage).
 
 
 ## NXPress
@@ -149,7 +149,7 @@ Right-click a batch row to open it in single-file mode, convert it, open its tit
 - **Settings → Updates → Plugins → nicoboss/nsz → Install / update…** fetches the latest stable GitHub release, excluding drafts and prereleases. Initial conversion also installs the plugin when needed.
 - Files are stored in `Plugins/NSZ` next to `NxFileViewer.exe`. The application directory must be writable for installation and updates. Managed paths in `active.json` are relative so the application can be moved with its plugin. AppData installations are not read, imported or used as a fallback. Install the plugin in the program directory. Custom executable paths remain unchanged.
 - The updater selects the official Windows x64 or ARM64 CLI asset, validates the SHA-256 digest published by GitHub, and runs `--help` with a timeout to check the required options. Only then is the active-version pointer replaced. This is a CLI compatibility check, not a conversion test against every game.
-- Installed plugins are not checked for stable updates before conversion. Use the manual update action under Updates. A missing plugin is still installed on demand. Existing saved NszCheckUpdates values are ignored. See [update checks](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Application-updates#request-cache-and-github-limits) for caching and API limits.
+- Installed plugins are not checked for stable updates before conversion. Use the manual update action under Updates. A missing plugin is still installed on demand. Existing saved NszCheckUpdates values are ignored. See [update checks](https://github.com/sandmaennchen5/NXForge/wiki/Application-updates#request-cache-and-github-limits) for caching and API limits.
 - The previous installed version remains available through **Use previous version**. Rolling back turns off automatic update checks so the next conversion keeps that version.
 - **Settings → Plugins → Compress / Decompress** controls compression level (1–22, default 18) and an optional custom executable. Managed installations display and save their active executable path. An external custom executable is checked for compatibility and is never automatically replaced. Installation is offered next to an empty path only when no installation exists; updates, rollback and cleanup are under Updates.
 - If an update check fails and a compatible version is already installed, the viewer logs a warning and continues with that version. A failed initial installation prevents conversion.
@@ -244,7 +244,7 @@ Each action offers **Next to source**, **Subdirectory for each action** and **Cu
 
 A successful summary includes **Open in Batch** for the generated files. Source verification, output verification and source read locking remain active. The removed option concerned automatic plugin-update checks, not file verification.
 
-Managed version pointers, per-version metadata and automatic migration use the [shared plugin version storage](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Plugin-version-storage).
+Managed version pointers, per-version metadata and automatic migration use the [shared plugin version storage](https://github.com/sandmaennchen5/NXForge/wiki/Plugin-version-storage).
 
 
 ## NXPress

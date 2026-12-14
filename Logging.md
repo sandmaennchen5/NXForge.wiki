@@ -1,6 +1,6 @@
 <!-- Generated from docs/Logging.md; edit the source repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Logging) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Logging)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Logging) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Logging)
 
 # Logging
 
@@ -33,7 +33,7 @@ At the general **Trace** level, passive RAM, heap and GC counters are recorded
 immediately and every ten seconds. Batch mode also enables memory diagnostics,
 CSV measurements at scan/history events and the manual GC button. A plugin-only
 Trace override does not enable global memory measurements. Automatic measurements
-do not force garbage collection. See [memory diagnostics](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Memory-diagnostics).
+do not force garbage collection. See [memory diagnostics](https://github.com/sandmaennchen5/NXForge/wiki/Memory-diagnostics).
 
 The live Log page retains at most 2,000 entries. Older entries remain in the session
 file, and the heading of the active file group is preserved when the limit is applied.
@@ -48,4 +48,4 @@ x64 and ARM64, WPF/Avalonia and bundled/system .NET without relying on an EXE na
 The Viewer report dialog can share a locally anonymized, editable excerpt publicly,
 upload the unchanged current session file privately, or do both. Anonymization is
 applied to the public excerpt; it does not alter the local file or private original.
-See [community features](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Community) for privacy, Support IDs and service receipts.
+See [community features](https://github.com/sandmaennchen5/NXForge/wiki/Community) for privacy, Support IDs and service receipts.

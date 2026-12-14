@@ -1,12 +1,12 @@
 <!-- German wiki text: edit .nxfileviewer-wiki-de.json in the wiki repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Update-sources) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Update-sources)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Update-sources) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Update-sources)
 
 > Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
 
 # Update- und Dienstquellen
 
-[package-manifest.json](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/src/config/package-manifest.json) definiert Programmupdate-Quellen
+[package-manifest.json](https://github.com/sandmaennchen5/NXForge/blob/master/src/config/package-manifest.json) definiert Programmupdate-Quellen
 und Migrationen. Publish ergänzt die Version und den EXE-Namen.
 Die interne ApplicationId bleibt bei einer Umbenennung stabil.
 
@@ -14,7 +14,7 @@ Die interne ApplicationId bleibt bei einer Umbenennung stabil.
 
 ```json
 "UpdateSources": [
-  "github:sandmaennchen5/fork_NxFileViewer",
+  "github:sandmaennchen5/NXForge",
   "gitlab:https://gitlab.com/team/application",
   "forgejo:https://forge.example.org/team/application",
   "manifest:https://updates.example.org/application/index.json"
@@ -57,7 +57,7 @@ Veröffentlichungsschritt. Ein Commit der lokalen Vorlage verändert keine Insta
 
 ```json
 "UpdateSourceOptions": {
-  "github:sandmaennchen5/fork_NxFileViewer": { "Enabled": true, "TimeoutSeconds": 15 },
+  "github:sandmaennchen5/NXForge": { "Enabled": true, "TimeoutSeconds": 15 },
   "gitlab:https://gitlab.com/team/application": { "Enabled": false, "TimeoutSeconds": 30 }
 }
 ```
@@ -76,7 +76,7 @@ sie zurück. Ohne Update-Zustand liefert das installierte Paketmanifest die Wert
 <a id="external-component-and-online-service-sources"></a>
 ## Externe Komponenten und Dienste
 
-[external-sources.json](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/src/config/external-sources.json) wird beim Build in die EXE eingebettet.
+[external-sources.json](https://github.com/sandmaennchen5/NXForge/blob/master/src/config/external-sources.json) wird beim Build in die EXE eingebettet.
 
 - FirmwareHashes und TitleDb: Repository, Ref und Pfad der Referenzdateien.
 - NszRepository/NandRepository: GitHub-Repositories für Plugin-Releases.

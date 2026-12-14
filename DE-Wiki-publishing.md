@@ -1,11 +1,13 @@
 <!-- German wiki text: edit .nxfileviewer-wiki-de.json in the wiki repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Wiki-publishing) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Wiki-publishing)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Wiki-publishing) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Wiki-publishing)
+
+> Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
 
 # Wiki erzeugen und veröffentlichen
 
 Das Wiki hat ein eigenes Repository:
-https://github.com/sandmaennchen5/fork_NxFileViewer.wiki.git
+https://github.com/sandmaennchen5/NXForge.wiki.git
 
 Die englische Dokumentation bleibt im Hauptrepository. Das Exportskript erzeugt
 daraus zusätzliche Wiki-Seiten mit Startseite, Navigation und korrigierten Links.
@@ -18,7 +20,7 @@ Im Stamm des Hauptrepositories:
 python -B .github/scripts/export_wiki.py
 ```
 
-Standardziel ist der benachbarte Ordner fork_NxFileViewer.wiki.
+Standardziel ist der benachbarte Ordner NXForge.wiki.
 Das ist zunächst ein Exportordner, nicht automatisch ein Git-Checkout.
 Der Export committet, klont oder pusht nichts.
 
@@ -34,9 +36,9 @@ Das separate Repo anschließend in einen leeren Ordner klonen. Ist der normale
 Exportordner bereits befüllt, für den Clone einen anderen leeren Ordner verwenden:
 
 ```powershell
-git clone https://github.com/sandmaennchen5/fork_NxFileViewer.wiki.git ../fork_NxFileViewer.wiki-publish
-python -B .github/scripts/export_wiki.py --output ../fork_NxFileViewer.wiki-publish --overwrite
-cd ../fork_NxFileViewer.wiki-publish
+git clone https://github.com/sandmaennchen5/NXForge.wiki.git ../NXForge.wiki-publish
+python -B .github/scripts/export_wiki.py --output ../NXForge.wiki-publish --overwrite
+cd ../NXForge.wiki-publish
 git status
 git add .
 git commit -m "Update documentation wiki"

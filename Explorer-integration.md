@@ -1,12 +1,12 @@
 <!-- Generated from docs/Explorer-integration.md; edit the source repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Explorer-integration) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Explorer-integration)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Explorer-integration) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Explorer-integration)
 
 # Explorer integration
 
 Settings → Program → Windows file associations provides independent controls for the classic and modern Explorer menus. Registration does not change the default app, Windows UserChoice, or the existing Open with registration. Both menus use the same native `IExplorerCommand` extension.
 
-The `NxFileViewer Fork` submenu offers these actions. Titles follow the app language (German, English, French or Spanish); before configuration, the Windows UI language is used with English as fallback. Changing the application language updates an installed menu for the next time it opens.
+The `NXForge` submenu offers these actions. Titles follow the app language (German, English, French or Spanish); before configuration, the Windows UI language is used with English as fallback. Changing the application language updates an installed menu for the next time it opens.
 
 | Selection | Action | Result |
 | --- | --- | --- |
@@ -59,8 +59,8 @@ The **Remove file associations** button unregisters only this fork's ProgID, Ope
 
 Running `./Publish.ps1` creates signed Explorer packages alongside the viewer ZIPs in `Publish/`:
 
-- `NxFileViewerFork.Explorer_1.0.1.0_win-x64.zip` contains `NxFileViewerFork.Explorer_1.0.1.0_x64.msix`.
-- `NxFileViewerFork.Explorer_1.0.1.0_win-arm64.zip` contains `NxFileViewerFork.Explorer_1.0.1.0_arm64.msix`.
+- `NXForge.Explorer_1.0.1.0_win-x64.zip` contains `NxFileViewerFork.Explorer_1.0.1.0_x64.msix`.
+- `NXForge.Explorer_1.0.1.0_win-arm64.zip` contains `NxFileViewerFork.Explorer_1.0.1.0_arm64.msix`.
 
 Upload both `_x64_setup.zip` and `_arm64_setup.zip` as assets of the official GitHub release. Keep their generated names so the in-app installer can find them. The downloader requires the GitHub SHA-256 asset digest (available on current uploads); re-upload an older asset if GitHub does not supply one. App ZIPs and Explorer setup ZIPs remain separate downloads.
 
@@ -68,7 +68,7 @@ Each setup ZIP contains its MSIX, the public `NxFileViewerFork.Explorer.cer`, `T
 
 Publishing creates a five-year self-signed code-signing certificate in **Current User > Personal** on first use and reuses it on later runs. Publishing never adds it to a trust store. The private key stays on the publishing machine and is never included in release files. Keep this certificate and its private key; an encrypted PFX backup may be made separately using Windows certificate management. Do not commit or distribute private keys or PFX files. A new signing certificate requires a new trust confirmation. Certificate expiry alone does not stop an installed extension. Previously timestamped packages can still be accepted after expiry while trust remains in place; Windows validates the timestamp. A valid signing certificate is needed to sign new packages. With the same valid certificate, later releases require no further certificate import. This is individual user trust, not globally recognized publisher trust.
 
-The numeric version is set by `ExplorerPackageVersion` in `NxFileViewer.csproj` (currently `1.0.5.0`). Increment this property when packaged Explorer contents change, independently of the viewer version. If absent, it is derived from the viewer version (`4.0.1-beta4` becomes `4.0.1.4`; the final release uses revision 65535). Use `-ExplorerPackageVersion` to override it. Increment it when updating an installed package with different contents. Signatures receive an RFC 3161 timestamp using DigiCert by default; use `-ExplorerTimestampServer` to override the endpoint.
+The numeric version is set by `ExplorerPackageVersion` in `NXForge.csproj` (`1.0.0.0` for the first NXForge release). NXForge uses its own package identity. Installing it through NXForge removes the previous modern Explorer package after the new package is installed. Increment the property when packaged Explorer contents change, independently of the viewer version. If absent, it is derived from the viewer version (`4.0.1-beta4` becomes `4.0.1.4`; the final release uses revision 65535). Use `-ExplorerPackageVersion` to override it. Increment it when updating an installed package with different contents. Signatures receive an RFC 3161 timestamp using DigiCert by default; use `-ExplorerTimestampServer` to override the endpoint.
 
 To use an existing signing identity instead:
 
@@ -83,18 +83,18 @@ This uses the supplied certificate without generating a local certificate or tru
 Rebuild all native architectures with Zig 0.13.0 (the same toolchain used for the association launcher):
 
 ```powershell
-./src/NxFileViewer.Explorer/build.ps1 -ZigExe C:/tools/zig/zig.exe
+./src/NXForge.Explorer/build.ps1 -ZigExe C:/tools/zig/zig.exe
 cd src
-dotnet build ./NxFileViewer/NxFileViewer.csproj
+dotnet build ./NXForge/NXForge.csproj
 ```
 
 The checked-in native DLLs are embedded in the viewer, so standard builds and single-file updates do not require a C++ toolchain. The x64/ARM64 package hosts are also checked in, so publishing MSIX does not need Zig either. Update these binaries together with the C++ source. Build a modern package separately using an existing code-signing certificate whose subject matches Publisher:
 
 ```powershell
-./src/NxFileViewer.Explorer/Build-Package.ps1 -Publisher 'CN=Your signing identity' -CertificateThumbprint YOUR_THUMBPRINT -Architecture x64
+./src/NXForge.Explorer/Build-Package.ps1 -Publisher 'CN=Your signing identity' -CertificateThumbprint YOUR_THUMBPRINT -Architecture x64
 ```
 
-Use `-Architecture arm64` for native ARM64 Explorer, even if the viewer runs under emulation. `-Unsigned` prepares a package for later signing; it does not bypass Windows certificate trust. The script does not create certificates or change trust stores. Supply `-SdkBin` if MakeAppx/SignTool are installed in a nonstandard location. Standalone package output is under `src/NxFileViewer.Explorer/bin`, or the supplied `-OutputDirectory`; the main publish script always uses its own output directory.
+Use `-Architecture arm64` for native ARM64 Explorer, even if the viewer runs under emulation. `-Unsigned` prepares a package for later signing; it does not bypass Windows certificate trust. The script does not create certificates or change trust stores. Supply `-SdkBin` if MakeAppx/SignTool are installed in a nonstandard location. Standalone package output is under `src/NXForge.Explorer/bin`, or the supplied `-OutputDirectory`; the main publish script always uses its own output directory.
 
 ## Validation checklist for a release
 

@@ -1,10 +1,10 @@
 <!-- Generated from docs/Development.md; edit the source repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Development) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Development)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Development) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Development)
 
 # Development and publishing
 
-[Documentation index](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Documentation) · [Project overview](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Home)
+[Documentation index](https://github.com/sandmaennchen5/NXForge/wiki/Documentation) · [Project overview](https://github.com/sandmaennchen5/NXForge/wiki/Home)
 
 ## Build
 
@@ -16,14 +16,14 @@ From the repository root:
 
 ```powershell
 cd src
-dotnet restore NxFileViewer.sln
-dotnet build NxFileViewer.sln -c Release --no-restore
+dotnet restore NXForge.sln
+dotnet build NXForge.sln -c Release --no-restore
 ```
 
 ## Add an application language
 
 Copy an existing `LocalizationKeys_XX.cs` file in
-`src/NxFileViewer/Shared/Localization/Keys`. Give the new public class a unique
+`src/NXForge/Shared/Localization/Keys`. Give the new public class a unique
 `LocalizationKeys_XX` name and set `CultureName` to its culture code, such as
 `it-IT`. Set `DisplayName` to the native language name and translate the
 `ILocalizationKeys` properties. Use `IsFallback = true` for the default
@@ -37,7 +37,7 @@ output directory and then run both executables:
 
 ```powershell
 $testOutput = [IO.Path]::GetFullPath((Join-Path $PWD '../work/tests/'))
-dotnet build NxFileViewer.sln -c Release "-p:OutDir=$testOutput"
+dotnet build NXForge.sln -c Release "-p:OutDir=$testOutput"
 & (Join-Path $testOutput 'NxFileViewer.Test.exe') -noLogo -noColor
 & (Join-Path $testOutput 'LibHac.NSZ.Test.exe') -noLogo -noColor
 ```
@@ -59,21 +59,21 @@ Use the explicit release mode from the **repository root**:
 .\Publish.ps1 -ReleasePackages
 ```
 
-It builds Viewer and LogViewer ZIPs for Windows, Linux and macOS, in standard and self-contained variants. It also produces firmware references, the update descriptor and optional Explorer packages. Use -LogViewerOnly to select the LogViewer or -SkipLogViewer to omit it. See [Explorer integration](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Explorer-integration#publishing) for signing options.
+It builds Viewer and LogViewer ZIPs for Windows, Linux and macOS, in standard and self-contained variants. It also produces firmware references, the update descriptor and optional Explorer packages. Use -LogViewerOnly to select the LogViewer or -SkipLogViewer to omit it. See [Explorer integration](https://github.com/sandmaennchen5/NXForge/wiki/Explorer-integration#publishing) for signing options.
 
 Windows Viewer ZIPs include NxFileViewerFork.exe, nxfileviewer-viewer.json, nxfileviewer-package.json and LICENSE.txt.
 
 The Build workflow provides separate artifacts retained for seven days. Release
 ZIPs belong in GitHub Releases for permanent downloads and application updates.
-See [update packages and release automation](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Application-updates).
+See [update packages and release automation](https://github.com/sandmaennchen5/NXForge/wiki/Application-updates).
 
 To edit the release download instructions, change
-[`.github/release-download-guide.md`](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/.github/release-download-guide.md).
+[`.github/release-download-guide.md`](https://github.com/sandmaennchen5/NXForge/blob/master/.github/release-download-guide.md).
 Put one-off messages about a rename or data migration in
-[`.github/release-notices.md`](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/.github/release-notices.md).
+[`.github/release-notices.md`](https://github.com/sandmaennchen5/NXForge/blob/master/.github/release-notices.md).
 An empty or comment-only notices file is omitted. Put `changelog`, `notices`
 and `downloads` in the desired order in
-[`.github/release-notes.conf`](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/.github/release-notes.conf).
+[`.github/release-notes.conf`](https://github.com/sandmaennchen5/NXForge/blob/master/.github/release-notes.conf).
 The Markdown templates support `{{ViewerVersion}}` and `{{ExplorerVersion}}`.
 
 In the Windows Publish GUI, open **GitHub workflows** to configure the
@@ -111,23 +111,20 @@ the target machine needs .NET 10 Desktop Runtime for the selected architecture.
 
 The Viewer project defines the visible name and storage names in
 `ViewerDisplayName`, `ViewerDataFolderName`, `ViewerMacDataFolderName` and
-`ViewerLogPrefix`. For a future NXForge release, set those to `NXForge`,
-`NXForge-Data`, `NXForge-Data` and `NXForge` respectively. Existing data
+`ViewerLogPrefix`. NXForge uses `NXForge`, `NXForge-Data`, `NXForge-Data`
+and `NXForge` respectively. Existing data
 folders remain discoverable on all three platforms. On its first regular launch,
 NXForge moves the selected legacy folder to the new name in the same location
 if the destination is free. If both names exist, startup offers a choice. The
 LogViewer reads the product name from new and old session headers.
 
-To restart numbering at 1.0.0, set the Viewer project `Version` to `1.0.0`
-and `ViewerReleaseSeries` to `nxforge`, then tag the release `nxforge-v1.0.0`.
-The tag distinguishes the two release series in the same GitHub repository,
-while the app and packages use version 1.0.0. Ship an NxFileViewer Fork release
-with the updated updater before publishing the first NXForge release. That
-updater can offer the transition from a higher legacy version. Installations
-with an earlier updater need the intermediate release or a manual install.
+The first NXForge release uses project version `1.0.0`, release series `nxforge`
+and tag `nxforge-v1.0.0`. NxFileViewer Fork 4.2.1 recognizes this tag as an
+upgrade. Installations with an earlier updater need the intermediate release
+or a manual install.
 
 The executable name, update manifests and application ID, macOS bundle ID,
-Windows registration IDs and Docker volume path are compatibility identifiers
+Windows registration IDs and Docker volume name are compatibility identifiers
 separate from these properties. Keep those stable for a display-name release.
 
 Publish commands read the version from the Viewer project or an explicit -Version. The Explorer extension has an independent version. Configure a local executable-copy target in the publish profile for testing.
@@ -192,7 +189,7 @@ Use `-OutputDirectory <path>` to change the output directory.
 
 Use `linux-arm64` for ARM64. AppImage packaging requires `appimagetool` on the
 Linux build host. The repository's CI installs it with
-[`Install-AppImageTool.sh`](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/.github/scripts/Install-AppImageTool.sh).
+[`Install-AppImageTool.sh`](https://github.com/sandmaennchen5/NXForge/blob/master/.github/scripts/Install-AppImageTool.sh).
 
 ### Build AppImage and DMG from Windows over SSH
 
@@ -241,7 +238,7 @@ is `/tmp`. Each build creates and removes its own subdirectory. Use hosts you
 trust with your source code.
 
 Under **Testkopien**, enable Windows, Linux or macOS individually and enter an
-optional test folder, such as `~/nxfileviewer-test`. A saved path alone does
+optional test folder, such as `~/nxforge-test`. A saved path alone does
 not enable copying. The menu shows when the chosen variant is missing from
 the build matrix. Choose a test architecture or leave it on **Automatisch** to use the worker architecture. The worker checks the selected architecture during the build
 and skips the test copy if no matching package is available. The
@@ -256,7 +253,7 @@ artifacts are still downloaded to Windows.
 
 In the expandable **Docker** section, enable **Docker-Testimage**, choose Ubuntu or Alpine and
 set a tag such as `local`. Publish sends the current checkout to the Docker
-host and builds `nxfileviewer-test:local` there. This can run without any
+host and builds `nxforge-test:local` there. This can run without any
 desktop build target. Docker must be installed and accessible to the SSH user.
 
 Leave the Docker host empty to reuse the Linux worker address. **Automatisch**
@@ -267,10 +264,10 @@ Enter a verified `SHA256:` fingerprint to pin the host in either mode.
 Without a fingerprint, the SSH client requires a previously trusted host key.
 For an OpenSSH proxy or jump host, use its regular `known_hosts` instead.
 The image stays on the Docker host and is visible in Dockhand when it manages
-that Docker environment. A test stack can reference `nxfileviewer-test:local`;
+that Docker environment. A test stack can reference `nxforge-test:local`;
 the remote build updates this test image tag. Enable **Add GHCR :local tag on
 the Docker host only** to show the same image as
-`ghcr.io/sandmaennchen5/fork_nxfileviewer:local` on that host. This adds a
+`ghcr.io/sandmaennchen5/NXForge:local` on that host. This adds a
 local tag, with no registry login or upload.
 
 ### macOS
@@ -291,7 +288,7 @@ and the legacy DMG ZIP. Distribute the direct `.dmg` for installing the app bund
 Use `-WithoutDotNet` with `Publish.ps1` to build a package that uses the
 installed runtime. Use `-AvaloniaLogViewer` for the LogViewer or
 `-Applications LogViewer` with the app ZIP command. For installing the resulting
-packages, see the [installation guide](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Installation).
+packages, see the [installation guide](https://github.com/sandmaennchen5/NXForge/wiki/Installation).
 
 ## Named selection profiles
 
@@ -336,20 +333,20 @@ explicit `-p:EnableSourceControlManagerQueries=true` overrides the local default
 
 ## Editable defaults and native components
 
-- [Application and naming defaults](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Configuration): embedded at build time; saved user settings take precedence.
-- [External sources](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Update-sources): service addresses and package update configuration.
-- [Explorer integration](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Explorer-integration): native x64/x86/ARM64 extension and package build.
-- [Download badge](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Download-badge): viewer-only release counters and scheduled updates.
-- [LogViewer](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/LogViewer) and [logging](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Logging): diagnostics and saved logs.
+- [Application and naming defaults](https://github.com/sandmaennchen5/NXForge/wiki/Configuration): embedded at build time; saved user settings take precedence.
+- [External sources](https://github.com/sandmaennchen5/NXForge/wiki/Update-sources): service addresses and package update configuration.
+- [Explorer integration](https://github.com/sandmaennchen5/NXForge/wiki/Explorer-integration): native x64/x86/ARM64 extension and package build.
+- [Download badge](https://github.com/sandmaennchen5/NXForge/wiki/Download-badge): viewer-only release counters and scheduled updates.
+- [LogViewer](https://github.com/sandmaennchen5/NXForge/wiki/LogViewer) and [logging](https://github.com/sandmaennchen5/NXForge/wiki/Logging): diagnostics and saved logs.
 
-Release diagnostics map source paths to `/_/NxFileViewer/`, with debug symbols
+Release diagnostics map source paths to `/_/NXForge/`, with debug symbols
 embedded in the executable. Runtime file paths remain visible.
 
 ## Contributing and attribution
 
-Contributions and translations are welcome. See [credits and dependency versions](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/CREDITS.txt),
-the [project license](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/LICENSE), [third-party notices](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/docs/THIRD-PARTY-NOTICES.txt)
-and [icon provenance](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Icon-provenance). License notices are embedded in the application and available offline on the Info page.
+Contributions and translations are welcome. See [credits and dependency versions](https://github.com/sandmaennchen5/NXForge/blob/master/CREDITS.txt),
+the [project license](https://github.com/sandmaennchen5/NXForge/blob/master/LICENSE), [third-party notices](https://github.com/sandmaennchen5/NXForge/blob/master/docs/THIRD-PARTY-NOTICES.txt)
+and [icon provenance](https://github.com/sandmaennchen5/NXForge/wiki/Icon-provenance). License notices are embedded in the application and available offline on the Info page.
 
 Based on [Myster-Tee/NxFileViewer](https://github.com/Myster-Tee/NxFileViewer) and
 [LibHac](https://github.com/Thealexbarney/LibHac). Thanks also to

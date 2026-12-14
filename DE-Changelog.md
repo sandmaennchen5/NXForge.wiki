@@ -1,6 +1,8 @@
 <!-- German wiki text: edit .nxfileviewer-wiki-de.json in the wiki repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Changelog) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Changelog)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Changelog) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Changelog)
+
+> Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
 
 # Änderungen in 4.2.1
 

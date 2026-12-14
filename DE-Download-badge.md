@@ -1,15 +1,15 @@
 <!-- German wiki text: edit .nxfileviewer-wiki-de.json in the wiki repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Download-badge) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Download-badge)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Download-badge) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Download-badge)
 
 > Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
 
 # Download-Zähler
 
-Der Badge verwendet [downloads.json](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/.github/downloads.json).
-[Der Workflow](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/.github/workflows/update-download-badge.yml) aktualisiert ihn alle sechs
+Der Badge verwendet [downloads.json](https://nxforge.sandmaennchen5.de/downloads.json).
+[Der Workflow](https://github.com/sandmaennchen5/NXForge/blob/master/.github/workflows/update-download-badge.yml) aktualisiert ihn alle sechs
 Stunden oder nach manuellem Start. Die Filterregel steht im
-[Zählskript](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/.github/scripts/update_download_badge.py).
+[Zählskript](https://github.com/sandmaennchen5/NXForge/blob/master/.github/scripts/update_download_badge.py).
 
 ## Welche Downloads zählen?
 

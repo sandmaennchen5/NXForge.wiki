@@ -1,6 +1,6 @@
 <!-- Generated from docs/Renaming.md; edit the source repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Renaming) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Renaming)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Renaming) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Renaming)
 
 # Naming patterns and batch naming
 
@@ -8,7 +8,7 @@ Patterns and character replacements are configured under **Settings → Naming s
 
 ## Editable preset catalog
 
-The developer-facing preset catalog, defaults and replacement characters are documented alongside the configuration files: [src/config](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Configuration#naming-presets).
+The developer-facing preset catalog, defaults and replacement characters are documented alongside the configuration files: [src/config](https://github.com/sandmaennchen5/NXForge/wiki/Configuration#naming-presets).
 
 Existing saved patterns are preserved. A pattern matching a preset selects that entry; other saved patterns show Manual without opening a dialog automatically. Changing the catalog default does not overwrite personal patterns in an existing settings file.
 

@@ -1,6 +1,8 @@
 <!-- German wiki text: edit .nxfileviewer-wiki-de.json in the wiki repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Icon-provenance) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Icon-provenance)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Icon-provenance) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Icon-provenance)
+
+> Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
 
 # Herkunft der Symbole
 

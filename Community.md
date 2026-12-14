@@ -1,10 +1,10 @@
 <!-- Generated from docs/Community.md; edit the source repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Community) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Community)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Community) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Community)
 
 # Feedback, polls and system reports
 
-[Documentation index](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Documentation) · [Logging](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Logging) · [Application updates](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Application-updates)
+[Documentation index](https://github.com/sandmaennchen5/NXForge/wiki/Documentation) · [Logging](https://github.com/sandmaennchen5/NXForge/wiki/Logging) · [Application updates](https://github.com/sandmaennchen5/NXForge/wiki/Application-updates)
 
 The Viewer provides these features through a compatible HTTPS companion service configured in the application settings.
 
@@ -110,5 +110,5 @@ private logs, report delivery and user management are individually selectable.
 The service starts with a new empty SQLite or MariaDB database. Old test databases
 are not upgraded automatically. Keep the private store outside the public webroot;
 never publish its configuration, keys, database, logs or backups. The full single-file
-service guide is maintained in [the companion-service README](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/tools/feedback/README.md).
+service guide is maintained in [the companion-service README](https://github.com/sandmaennchen5/NXForge/blob/master/tools/feedback/README.md).
 App version updates do not upload or deploy that website automatically.

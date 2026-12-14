@@ -1,6 +1,6 @@
 <!-- German wiki text: edit .nxfileviewer-wiki-de.json in the wiki repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/NSZ-reader-update) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-NSZ-reader-update)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/NSZ-reader-update) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-NSZ-reader-update)
 
 > Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
 
@@ -44,4 +44,4 @@ aufaddiert werden.
 Synthetische Tests decken Blockgrenzen, Rückwärtslesen, kurze Reads, EOF, fehlerhafte
 Größen und Freigabe ab. Sie benötigen keine Spiele oder Schlüssel.
 Details und historischer Teststand stehen in der englischen Referenz; aktuelle
-Build-/Testbefehle enthält [Entwicklung](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Development).
+Build-/Testbefehle enthält [Entwicklung](https://github.com/sandmaennchen5/NXForge/wiki/DE-Development).

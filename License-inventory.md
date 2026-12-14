@@ -1,11 +1,11 @@
 <!-- Generated from docs/licenses/README.md; edit the source repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/License-inventory) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-License-inventory)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/License-inventory) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-License-inventory)
 
 # License inventory maintenance
 
 CREDITS.txt lists direct and transitive runtime packages from
-src/NxFileViewer/obj/project.assets.json. When updating a package, review its
+src/NXForge/obj/project.assets.json. When updating a package, review its
 NuGet metadata and upstream notices, update CREDITS.txt and the files here, then
 regenerate docs/THIRD-PARTY-NOTICES.txt. Build/test tools and optional external
 plugins are outside this runtime inventory.

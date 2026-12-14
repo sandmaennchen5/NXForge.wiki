@@ -1,6 +1,6 @@
 <!-- German wiki text: edit .nxfileviewer-wiki-de.json in the wiki repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Batch-history) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Batch-history)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Batch-history) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Batch-history)
 
 # Stapelverlauf und Fortsetzen
 

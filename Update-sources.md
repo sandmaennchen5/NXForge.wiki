@@ -1,6 +1,6 @@
 <!-- Generated from src/config/Update-sources.md; edit the source repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Update-sources) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Update-sources)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Update-sources) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Update-sources)
 
 # Update source configuration
 
@@ -12,7 +12,7 @@ Edit `src/config/package-manifest.json`. Publishing fills in the version and exe
 
 ```json
 "UpdateSources": [
-  "github:sandmaennchen5/fork_NxFileViewer",
+  "github:sandmaennchen5/NXForge",
   "gitlab:https://gitlab.example.org/team/subgroup/application",
   "forgejo:https://codeberg.org/team/application",
   "manifest:https://updates.example.org/application/index.json"
@@ -66,7 +66,7 @@ Serve the generated `nxfileviewer-update.json` unchanged with its ZIPs in the sa
 
 `Url` is optional and can be absolute HTTPS or relative to the manifest. Without it, `AssetName` is resolved next to the manifest. Each release may list four architecture/runtime variants. Beta versions are previews; draft entries are never offered. Replacing a live independent catalog is its publication step: keep future entries marked as drafts until their files are ready. Committing the package template alone changes no installed programs.
 
-All providers share package/EXE/version/architecture validation, transactional migrations, rollback and the embedded PowerShell installer. Migration rules and the supported move actions (including unsupported copy/delete actions) are documented in [Available manifest actions](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Application-updates#available-manifest-actions). The publication workflow in this repository remains GitHub Actions; client support does not automatically deploy GitLab/Forgejo CI pipelines or mirrors.
+All providers share package/EXE/version/architecture validation, transactional migrations, rollback and the embedded PowerShell installer. Migration rules and the supported move actions (including unsupported copy/delete actions) are documented in [Available manifest actions](https://github.com/sandmaennchen5/NXForge/wiki/Application-updates#available-manifest-actions). The publication workflow in this repository remains GitHub Actions; client support does not automatically deploy GitLab/Forgejo CI pipelines or mirrors.
 
 API references: [GitLab releases](https://docs.gitlab.com/api/releases/), [Forgejo API and pagination](https://forgejo.org/docs/latest/user/api/usage/).
 
@@ -76,11 +76,11 @@ Keep source strings in `UpdateSources` and configure them by name in `UpdateSour
 
 ```json
 "UpdateSourceOptions": {
-  "github:sandmaennchen5/fork_NxFileViewer": {
+  "github:sandmaennchen5/NXForge": {
     "Enabled": true,
     "TimeoutSeconds": 15
   },
-  "gitlab:https://gitlab.com/sandmaennchen5/fork_NxFileViewer": {
+  "gitlab:https://gitlab.com/sandmaennchen5/NXForge": {
     "Enabled": false,
     "TimeoutSeconds": 30
   }
@@ -93,7 +93,7 @@ Edit the repository template for future packages. Successful installation saves 
 
 ## External component and online-service sources
 
-Edit [external-sources.json](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/src/config/external-sources.json) before building or publishing. This separate configuration controls:
+Edit [external-sources.json](https://github.com/sandmaennchen5/NXForge/blob/master/src/config/external-sources.json) before building or publishing. This separate configuration controls:
 
 - `FirmwareHashes`: GitHub `Repository`, Git `Ref` (branch/tag/commit) and repository-relative `Path` for hash JSONs.
 - `TitleDb`: the same fields for regional TitleDB JSONs; an empty `Path` means the repository root.
@@ -125,9 +125,9 @@ Existing saved personal title website/API settings are retained; changed default
 
 ```json
 "ExplorerSources": [
-  "github:sandmaennchen5/fork_NxFileViewer",
-  "gitlab:https://gitlab.com/sandmaennchen5/fork_NxFileViewer",
-  "forgejo:https://git.sandmaennchen5.de/sandmaennchen5/fork_NxFileViewer"
+  "github:sandmaennchen5/NXForge",
+  "gitlab:https://gitlab.com/sandmaennchen5/NXForge",
+  "forgejo:https://git.sandmaennchen5.de/sandmaennchen5/NXForge"
 ]
 ```
 

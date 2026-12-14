@@ -1,10 +1,10 @@
 <!-- Generated from docs/SD-and-MTP.md; edit the source repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/SD-and-MTP) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-SD-and-MTP)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/SD-and-MTP) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-SD-and-MTP)
 
 # Homebrew, Switch SD cards and MTP
 
-[Documentation index](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Documentation) · [Project overview](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Home)
+[Documentation index](https://github.com/sandmaennchen5/NXForge/wiki/Documentation) · [Project overview](https://github.com/sandmaennchen5/NXForge/wiki/Home)
 
 NRO files can be opened individually, in ZIP/7z archives and in batch checks. The overview reads embedded NACP title names, author/publisher, display version, languages, build ID and icon. Embedded assets are optional; NRO files do not need keys and do not receive NCA signature or integrity verification.
 

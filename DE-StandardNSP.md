@@ -1,6 +1,8 @@
 <!-- German wiki text: edit .nxfileviewer-wiki-de.json in the wiki repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/StandardNSP) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-StandardNSP)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/StandardNSP) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-StandardNSP)
+
+> Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
 
 # StandardNSP prüfen und neu bauen
 
@@ -8,4 +10,4 @@
 
 **Als StandardNSP neu bauen** schreibt ein separates NSP und meldet seine SHA-256-Prüfsumme. Die Prüfung benötigt eigene `prod.keys`. Je nach Dump kann eine Referenzdatei mit dem passenden Zertifikat oder signierten Update-Ticket erforderlich sein. Die englische Anleitung enthält die genauen Voraussetzungen und Referenzvergleiche.
 
-[Benutzerhandbuch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-User-guide) · [Issue #55](https://github.com/sandmaennchen5/fork_NxFileViewer/issues/55)
+[Benutzerhandbuch](https://github.com/sandmaennchen5/NXForge/wiki/DE-User-guide) · [Issue #55](https://github.com/sandmaennchen5/NXForge/issues/55)

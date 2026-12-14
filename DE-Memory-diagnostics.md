@@ -1,6 +1,6 @@
 <!-- German wiki text: edit .nxfileviewer-wiki-de.json in the wiki repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Memory-diagnostics) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Memory-diagnostics)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Memory-diagnostics) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Memory-diagnostics)
 
 > Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
 
@@ -31,5 +31,5 @@ Dekompressions-Caches haben unterschiedliche Lebensdauern. Ein steigender
 Prozess-Arbeitssatz ist deshalb nicht automatisch ein dauerhaftes Speicherleck.
 Für solid NCZ kann zusätzlich erheblicher Platz auf der Festplatte nötig sein.
 
-Der [LogViewer](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-LogViewer) bietet einen RAM-/GC-Filter. Weitere Einzelheiten
+Der [LogViewer](https://github.com/sandmaennchen5/NXForge/wiki/DE-LogViewer) bietet einen RAM-/GC-Filter. Weitere Einzelheiten
 und Messhinweise enthält die englische Referenz über den Sprachumschalter.

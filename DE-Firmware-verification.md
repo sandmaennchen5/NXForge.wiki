@@ -1,6 +1,6 @@
 <!-- German wiki text: edit .nxfileviewer-wiki-de.json in the wiki repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Firmware-verification) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Firmware-verification)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Firmware-verification) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Firmware-verification)
 
 > Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
 
@@ -40,5 +40,5 @@ verfügbare Firmware-Stände.
 
 Bei mehreren Quellen wird für den tatsächlichen Import jeder vollständige Bestand
 einschließlich seiner Dateien geprüft. Fehlerhafte Teilbestände werden verworfen,
-bevor eine andere Quelle verwendet wird. Siehe [Quellen](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Update-sources)
-und [Referenzpflege](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Firmware-reference-maintenance).
+bevor eine andere Quelle verwendet wird. Siehe [Quellen](https://github.com/sandmaennchen5/NXForge/wiki/DE-Update-sources)
+und [Referenzpflege](https://github.com/sandmaennchen5/NXForge/wiki/DE-Firmware-reference-maintenance).

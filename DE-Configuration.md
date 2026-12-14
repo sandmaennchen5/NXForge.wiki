@@ -1,6 +1,6 @@
 <!-- German wiki text: edit .nxfileviewer-wiki-de.json in the wiki repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Configuration) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Configuration)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Configuration) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Configuration)
 
 > Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
 
@@ -10,10 +10,10 @@ Die vier Dateien stehen im Hauptrepository unter src/config:
 
 | Datei | Aufgabe |
 | --- | --- |
-| [default-settings.json](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/src/config/default-settings.json) | Allgemeine Vorgaben und Checkboxen |
-| [naming-presets.json](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/src/config/naming-presets.json) | Benennungsvorlagen und Zeichenersetzung |
-| [package-manifest.json](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/src/config/package-manifest.json) | Update-Quellen, Optionen und Migrationen |
-| [external-sources.json](https://github.com/sandmaennchen5/fork_NxFileViewer/blob/master/src/config/external-sources.json) | Plugin-, Firmware-, Explorer- und Online-Quellen |
+| [default-settings.json](https://github.com/sandmaennchen5/NXForge/blob/master/src/config/default-settings.json) | Allgemeine Vorgaben und Checkboxen |
+| [naming-presets.json](https://github.com/sandmaennchen5/NXForge/blob/master/src/config/naming-presets.json) | Benennungsvorlagen und Zeichenersetzung |
+| [package-manifest.json](https://github.com/sandmaennchen5/NXForge/blob/master/src/config/package-manifest.json) | Update-Quellen, Optionen und Migrationen |
+| [external-sources.json](https://github.com/sandmaennchen5/NXForge/blob/master/src/config/external-sources.json) | Plugin-, Firmware-, Explorer- und Online-Quellen |
 
 <a id="default-settings"></a>
 ## Standard-Einstellungen
@@ -71,5 +71,5 @@ ReplaceWhiteSpaceChars (false) und WhiteSpaceCharsReplacement (_).
 Ein leerer Ersatztext entfernt die Zeichen. Unzulässige Windows-Zeichen werden
 vom Betriebssystem ermittelt; Schrägstriche im Muster dienen als Ordnertrenner.
 
-Weitere Details stehen bei [Umbenennen](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Renaming) und
-[Update-/Dienstquellen](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Update-sources).
+Weitere Details stehen bei [Umbenennen](https://github.com/sandmaennchen5/NXForge/wiki/DE-Renaming) und
+[Update-/Dienstquellen](https://github.com/sandmaennchen5/NXForge/wiki/DE-Update-sources).

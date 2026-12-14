@@ -1,10 +1,10 @@
 <!-- Generated from docs/StandardNSP.md; edit the source repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/StandardNSP) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-StandardNSP)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/StandardNSP) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-StandardNSP)
 
 # StandardNSP verification and rebuilding
 
-The **StandardNSP** menu in the file toolbar checks and rebuilds uncompressed NSPs. In Batch check, select one or more eligible NSPs and use the StandardNSP actions in the context menu. Enable the optional **StandardNSP** column to see each source's result. Use it to check a dump for preservation, rebuild a compatible dump into a reproducible layout, or compare a rebuilt package with a known reference. The feature implements the workflows discussed in [Issue #55](https://github.com/sandmaennchen5/fork_NxFileViewer/issues/55).
+The **StandardNSP** menu in the file toolbar checks and rebuilds uncompressed NSPs. In Batch check, select one or more eligible NSPs and use the StandardNSP actions in the context menu. Enable the optional **StandardNSP** column to see each source's result. Use it to check a dump for preservation, rebuild a compatible dump into a reproducible layout, or compare a rebuilt package with a known reference. The feature implements the workflows discussed in [Issue #55](https://github.com/sandmaennchen5/NXForge/issues/55).
 
 ## What StandardNSP standardizes
 
@@ -19,7 +19,7 @@ The rebuild writes the retained content NCAs in CNMT order, followed by the meta
 - For rebuilding, choose a new filename and allow enough free space for a separate copy of the package.
 - Have a Common certificate or a suitable reference NSP available if the source has a different certificate chain. For an update whose original ticket signature was blanked, use a reference NSP for the same update containing the matching signed ticket.
 
-See [key setup and discovery](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/User-guide#keys-and-title-sources) and [compression and decompression](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/NSZ-plugin).
+See [key setup and discovery](https://github.com/sandmaennchen5/NXForge/wiki/User-guide#keys-and-title-sources) and [compression and decompression](https://github.com/sandmaennchen5/NXForge/wiki/NSZ-plugin).
 
 ## Check an NSP
 

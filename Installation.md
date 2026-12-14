@@ -1,10 +1,10 @@
 <!-- Generated from docs/Installation.md; edit the source repository and export again. -->
 
-# Install NxFileViewer Fork
+# Install NXForge
 
-[Documentation index](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Documentation) · [GitHub releases](https://github.com/sandmaennchen5/fork_NxFileViewer/releases)
+[Documentation index](https://github.com/sandmaennchen5/NXForge/wiki/Documentation) · [GitHub releases](https://github.com/sandmaennchen5/NXForge/releases)
 
-Open **Assets** on the release page and choose the Viewer package for your system. Packages named `NxFileViewerFork.LogViewer` contain the separate log viewer. If the stable release has no package for your platform, check the prereleases.
+Open **Assets** on the release page and choose the Viewer package for your system. Packages named NXForge.LogViewer (or NxFileViewerFork.LogViewer in older releases) contain the separate log viewer. If the stable release has no package for your platform, check the prereleases.
 
 | System | Architecture | Package |
 | --- | --- | --- |
@@ -16,32 +16,32 @@ Choose **`with-net`** to use the included .NET runtime. With **`without-net`**, 
 
 ## Windows
 
-1. Extract the ZIP to a folder you can write to, such as `%USERPROFILE%\Apps\NxFileViewerFork`.
-2. Start `NxFileViewerFork.exe` from the extracted folder.
-3. Configure your key files under **Settings → Keys**, if needed. [Keys and title sources](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/User-guide#keys-and-title-sources)
+1. Extract the ZIP to a folder you can write to, such as `%USERPROFILE%\Apps\NXForge`.
+2. Start the executable from the extracted folder. Updated installations use NXForge.exe. The 1.0.0 transition archive starts with NxFileViewerFork.exe.
+3. Configure your key files under **Settings → Keys**, if needed. [Keys and title sources](https://github.com/sandmaennchen5/NXForge/wiki/User-guide#keys-and-title-sources)
 
-Windows file associations and Explorer integration are optional. [Explorer integration](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Explorer-integration)
+Windows file associations and Explorer integration are optional. [Explorer integration](https://github.com/sandmaennchen5/NXForge/wiki/Explorer-integration)
 
 ## Linux
 
 ### AppImage
 
-Extract the `.AppImage.zip` into a writable folder such as `~/Applications` to get `NxFileViewerFork.AppImage`. A direct `.AppImage` can also be saved there. In that folder, mark the file as executable and start it. Substitute your actual download filename in both commands.
+Extract the `.AppImage.zip` into a writable folder such as `~/Applications` to get `NXForge.AppImage` in regular releases. A direct `.AppImage` can also be saved there. In that folder, mark the file as executable and start it. Substitute your actual download filename in both commands.
 
 ```sh
-chmod +x './NxFileViewerFork.AppImage'
-./NxFileViewerFork.AppImage
+chmod +x './NXForge.AppImage'
+./NXForge.AppImage
 ```
 
-If the AppImage reports a FUSE error on Debian or LMDE, follow the AppImage FUSE guide. You can also try `APPIMAGE_EXTRACT_AND_RUN=1 ./NxFileViewerFork.AppImage` to start it without FUSE. [AppImage FUSE troubleshooting](https://docs.appimage.org/user-guide/troubleshooting/fuse.html)
+If the AppImage reports a FUSE error on Debian or LMDE, follow the AppImage FUSE guide. You can also try `APPIMAGE_EXTRACT_AND_RUN=1 ./NXForge.AppImage` to start it without FUSE. [AppImage FUSE troubleshooting](https://docs.appimage.org/user-guide/troubleshooting/fuse.html)
 
 ### ZIP with the Linux executable
 
 Extract the ZIP into a writable folder and open that folder in a terminal. Start the executable directly.
 
 ```sh
-chmod +x ./NxFileViewerFork
-./NxFileViewerFork
+chmod +x ./NXForge
+./NXForge
 ```
 
 For either Linux package, **Settings → Program → Shortcuts** can create entries in the applications menu, on the desktop, or both. Recreate them if you move the program.
@@ -57,25 +57,27 @@ The installed app needs write access to its data directory. The updater also nee
 
 | Package | Default data location |
 | --- | --- |
-| Windows ZIP | `NxFileViewerFork-Daten\` next to `NxFileViewerFork.exe` |
-| Linux AppImage | `NxFileViewerFork-Daten/` next to the original `.AppImage` |
-| Linux ZIP | `NxFileViewerFork-Daten/` next to the `NxFileViewerFork` executable |
-| macOS app in `/Applications` or `~/Applications` | `~/Documents/NxFileViewerFork-Daten/` |
-| macOS app elsewhere or standalone executable | `NxFileViewerFork-Daten/` next to the app or executable |
+| Windows ZIP | `NXForge-Data\` next to `NXForge.exe` |
+| Linux AppImage | `NXForge-Data/` next to the original `.AppImage` |
+| Linux ZIP | `NXForge-Data/` next to the `NXForge` executable |
+| macOS app in `/Applications` or `~/Applications` | `~/Documents/NXForge-Data/` |
+| macOS app elsewhere or standalone executable | `NXForge-Data/` next to the app or executable |
 
-The viewer checks three locations: next to the program, `NxFileViewerFork-Daten` in the user's Documents folder, and the platform's local user data folder.
+On its first regular launch, NXForge moves the active legacy data folder to `NXForge-Data` in the same location when the destination is free. If both folders exist, the startup dialog lets you choose which one to use and whether to remove the other.
+
+The viewer checks three locations: next to the program, `NXForge-Data` in the user's Documents folder, and the platform's local user data folder.
 
 | Platform | Local user data folder |
 | --- | --- |
-| Windows | `%LOCALAPPDATA%\NxFileViewerFork-Daten\` |
-| Linux | `$XDG_DATA_HOME/NxFileViewerFork-Daten/` (defaults to `~/.local/share/NxFileViewerFork-Daten/`) |
-| macOS | `~/Library/Application Support/NxFileViewer Fork/` |
+| Windows | `%LOCALAPPDATA%\NXForge-Data\` |
+| Linux | `$XDG_DATA_HOME/NXForge-Data/` (defaults to `~/.local/share/NXForge-Data/`) |
+| macOS | `~/Library/Application Support/NXForge-Data/` |
 
 If more than one exists, the viewer asks which folder to use on every launch. The choice applies to the current session. The selection dialog can also permanently delete the unselected folders after opening the chosen folder. **Settings → Program → Data folder** shows the active path and can move a dedicated data folder to a free location on the next launch.
 
 On the first launch after upgrading macOS, the viewer copies known data from inside the old bundle. Existing files at the selected destination take precedence. Before manually replacing an older bundle, keep a copy of it. In Finder, choose **Show Package Contents** and open **Contents → MacOS** to recover settings, scan ZIPs under History, logs, plugins and keys.
 
-The data location holds `NxFileViewerFork.settings.json`, plus folders such as `Logs`, `History` and `Plugins` as they are used. Key files can also live there. A custom path configured under **Settings → Keys** points to the location you selected.
+The data location holds `NXForge.settings.json`, plus folders such as `Logs`, `History` and `Plugins` as they are used. Key files can also live there. A custom path configured under **Settings → Keys** points to the location you selected.
 
 ### Move existing program data
 
@@ -85,4 +87,4 @@ The local usage statistics state is stored in `Plugins/CacheUpdates/`. Existing 
 
 ## Update the installed application
 
-Use **Settings → Updates**. The Viewer selects an update matching the installed platform, architecture and .NET variant. On macOS it prefers a direct DMG and can use the App ZIP when a matching DMG is unavailable. The installed app stays at the same path. AppImage updates likewise replace the file at its current path. If your installed version predates support for updating its package type, replace it manually once. [Application updates](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Application-updates)
+Use **Settings → Updates**. The Viewer selects an update matching the installed platform, architecture and .NET variant. On macOS it prefers a direct DMG and can use the App ZIP when a matching DMG is unavailable. The installed app stays at the same path. AppImage updates likewise replace the file at its current path. If your installed version predates support for updating its package type, replace it manually once. [Application updates](https://github.com/sandmaennchen5/NXForge/wiki/Application-updates)

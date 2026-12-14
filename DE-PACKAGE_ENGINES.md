@@ -1,6 +1,6 @@
 <!-- German wiki text: edit .nxfileviewer-wiki-de.json in the wiki repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/PACKAGE_ENGINES) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-PACKAGE_ENGINES)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/PACKAGE_ENGINES) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-PACKAGE_ENGINES)
 
 > Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
 

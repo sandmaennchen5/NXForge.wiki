@@ -1,6 +1,6 @@
 <!-- Generated from docs/NAND-plugin.md; edit the source repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/NAND-plugin) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-NAND-plugin)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/NAND-plugin) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-NAND-plugin)
 
 # NxNandManager plugin
 
@@ -54,4 +54,4 @@ variant; CLI-only versions remain disabled. Starting a GUI does not download a
 plugin. Windows applies the permissions requested by that plugin.
 
 
-Managed version pointers, per-version metadata and automatic migration use the [shared plugin version storage](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Plugin-version-storage).
+Managed version pointers, per-version metadata and automatic migration use the [shared plugin version storage](https://github.com/sandmaennchen5/NXForge/wiki/Plugin-version-storage).

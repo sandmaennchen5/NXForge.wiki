@@ -1,6 +1,6 @@
 <!-- German wiki text: edit .nxfileviewer-wiki-de.json in the wiki repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Logging) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Logging)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Logging) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Logging)
 
 > Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
 
@@ -40,7 +40,7 @@ Automatische Messungen erzwingen keine Garbage Collection.
 
 Die sichtbare Logansicht hält höchstens 2.000 Einträge. Ältere Meldungen bleiben
 in der Sitzungsdatei; die aktive Dateigruppenüberschrift bleibt sichtbar.
-Siehe [Speicherdiagnose](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Memory-diagnostics).
+Siehe [Speicherdiagnose](https://github.com/sandmaennchen5/NXForge/wiki/DE-Memory-diagnostics).
 ## Neu in 4.1.1-beta3
 
 Der Sitzungskopf enthält Programm-/Build- und Assembly-Version, Betriebssystem,
@@ -49,4 +49,4 @@ Damit sind x86/x64/ARM64 und gebündelte oder systemweite Runtime unterscheidbar
 
 Nur der öffentlich geteilte Log-Auszug wird lokal anonymisiert und bleibt vor dem
 Senden bearbeitbar. Das optionale private Original bleibt unverändert und kann
-persönliche Pfade/Namen enthalten. Siehe [Community-Funktionen](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Community).
+persönliche Pfade/Namen enthalten. Siehe [Community-Funktionen](https://github.com/sandmaennchen5/NXForge/wiki/DE-Community).

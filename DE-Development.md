@@ -1,6 +1,8 @@
 <!-- German wiki text: edit .nxfileviewer-wiki-de.json in the wiki repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Development) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Development)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Development) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Development)
+
+> Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
 
 # Bauen, Testen und Veröffentlichen
 
@@ -60,12 +62,12 @@ Mehrere Schalter sind kombinierbar. Beispiel:
 Die EXEs landen in versionierten Unterordnern. Diese Auswahl erzeugt keine ZIPs,
 Firmware-Pakete, Explorer-Setups oder Release-Descriptoren.
 
-Konfiguration siehe [src/config](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Configuration), native Explorer-Builds
-siehe [Explorer-Integration](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Explorer-integration).
+Konfiguration siehe [src/config](https://github.com/sandmaennchen5/NXForge/wiki/DE-Configuration), native Explorer-Builds
+siehe [Explorer-Integration](https://github.com/sandmaennchen5/NXForge/wiki/DE-Explorer-integration).
 Release-Diagnosen verwenden /_/NxFileViewer/ statt des lokalen Checkoutpfads;
 Laufzeit-Dateipfade bleiben sichtbar. Lizenzhinweise sind im Programm unter Info
 auch offline verfügbar.
 
 ## Version und Veröffentlichung
 
-Die Viewer-Version steht in `NxFileViewer.csproj`. Der Explorer besitzt eine eigene Paketversion. Der Release-Workflow entnimmt die Release Notes dem passenden Abschnitt des [Changelogs](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Changelog). Kompatibilitätsoptionen für alte Windows-WPF- und Avalonia-ZIPs sind unter [Anwendungsupdates](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Application-updates) beschrieben.
+Die Viewer-Version steht in `NxFileViewer.csproj`. Der Explorer besitzt eine eigene Paketversion. Der Release-Workflow entnimmt die Release Notes dem passenden Abschnitt des [Changelogs](https://github.com/sandmaennchen5/NXForge/wiki/DE-Changelog). Kompatibilitätsoptionen für alte Windows-WPF- und Avalonia-ZIPs sind unter [Anwendungsupdates](https://github.com/sandmaennchen5/NXForge/wiki/DE-Application-updates) beschrieben.

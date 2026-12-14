@@ -1,6 +1,6 @@
 <!-- German wiki text: edit .nxfileviewer-wiki-de.json in the wiki repository and export again. -->
 
-[English](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/Explorer-integration) | [Deutsch](https://github.com/sandmaennchen5/fork_NxFileViewer/wiki/DE-Explorer-integration)
+[English](https://github.com/sandmaennchen5/NXForge/wiki/Explorer-integration) | [Deutsch](https://github.com/sandmaennchen5/NXForge/wiki/DE-Explorer-integration)
 
 > Hinweis: Die englische Quelle wurde seit der letzten deutschen Überarbeitung geändert. Bitte auch die englische Fassung prüfen.
 
